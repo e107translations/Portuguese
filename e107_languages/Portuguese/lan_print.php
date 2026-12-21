@@ -1,13 +1,15 @@
 <?php
+/*
++---------------------------------------------------------------+
+|        e107 website content management system Portuguese Language File
+|        Released under the terms and conditions of the
+|        GNU General Public License (http://gnu.org).
+|        Last Modified: 2026/12/20 19:54:54
+|
++---------------------------------------------------------------+
+*/
 
-return [
-    'LAN_PRINT_86' => "Categoria:",
-    'LAN_PRINT_87' => "por",
-    'LAN_PRINT_94' => "Postado por",
-    'LAN_PRINT_135' => "Notícia:",
-    'LAN_PRINT_303' => "Esta notícia é de",
-    'LAN_PRINT_305' => "Subposição:",
-    'LAN_PRINT_306' => "Isto é de:",
-    'LAN_PRINT_307' => "Imprimir esta página",
-    'LAN_PRINT_1' => "impressora amigável",
-];
+define('LAN_PRINT_PAGE_NAME', 'Versão para impressão');
+define('LAN_PRINT_303', 'Esta notícia é de');
+define('LAN_PRINT_307', 'Imprimir esta página');
+define('LAN_PRINT_1', 'impressora amigável');
