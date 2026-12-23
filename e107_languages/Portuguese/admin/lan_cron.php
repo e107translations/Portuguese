@@ -1,111 +1,105 @@
 <?php
-/*
-+---------------------------------------------------------------+
-|        e107 website content management system Portuguese Language File
-|        Released under the terms and conditions of the
-|        GNU General Public License (http://gnu.org).
-|        Last Modified: 2026/12/20 21:29:08
-|
-+---------------------------------------------------------------+
-*/
-define('PAGE_NAME', 'Agendar Tarefas');
-define('LAN_CRON_M_02', 'Refrescar');
-define('LAN_CRON_M_SETUP', 'Configuração');
-define('LAN_CRON_2', 'Função');
-define('LAN_CRON_3', 'Aba');
-define('LAN_CRON_4', 'Última execução');
-define('LAN_CRON_01_1', 'Endereço electrónico de teste');
-define('LAN_CRON_01_2', 'Envie um endereço electrónico de teste para [eml].');
-define('LAN_CRON_01_3', 'Recomendado para testar o sistema de agendamento.');
-define('LAN_CRON_02_1', 'Fila de mensagens');
-define('LAN_CRON_02_2', 'Fila de mensagens do processo.');
-define('LAN_CRON_03_1', 'Correio Bounce cheque');
-define('LAN_CRON_03_2', 'Verifique e-mails bounced.');
-define('LAN_CRON_04_1', 'Proibição Retrigger Check');
-define('LAN_CRON_04_2', 'Processo retriggers de salto.');
-define('LAN_CRON_04_3', 'Somente é necessário quando o disparo de proibições habilitadas.');
-define('LAN_CRON_05_1', 'Cópia de segurança de banco de dados');
-define('LAN_CRON_05_2', 'Fazer cópia de segurança do banco de dados do sistema para');
-define('LAN_CRON_06_1', 'Accionador de proibição de processo');
-define('LAN_CRON_6', 'Não podia importar Prefs');
-define('LAN_CRON_7', 'Não podia importar configurações de temporização');
-define('LAN_CRON_8', 'Configurações de temporização importados para');
-define('LAN_CRON_9', '[x] minutos e [y] segundos atrás.');
-define('LAN_CRON_10', '[y] segundos atrás.');
-define('LAN_CRON_11', 'Crons ativo');
-define('LAN_CRON_12', 'Última atualização de cron');
-define('LAN_CRON_20_1', 'Seleção para atualização de e107');
-define('LAN_CRON_20_2', 'Verifique e107.org para atualizações de núcleo');
-define('LAN_CRON_20_3', 'Recomendado para manter o sistema atualizado.');
-define('LAN_CRON_20_4', 'Atualizar este repositório Git');
-define('LAN_CRON_20_5', 'Atualize esta instalação do e107 com os arquivos mais recentes do github.');
-define('LAN_CRON_20_6', 'Recomendado para desenvolvedores somente.');
-define('LAN_CRON_20_8', 'Pode causar instabilidade do site!');
-define('LAN_CRON_30', 'Cada minuto');
-define('LAN_CRON_31', 'Todos os outros minutos');
-define('LAN_CRON_32', 'Cada 5 minutos');
-define('LAN_CRON_33', 'Cada 10 minutos');
-define('LAN_CRON_34', 'A cada 15 minutos');
-define('LAN_CRON_35', 'Cada 30 minutos');
-define('LAN_CRON_36', 'Cada hora');
-define('LAN_CRON_37', 'Todas as outras horas');
-define('LAN_CRON_38', 'Cada 3 horas');
-define('LAN_CRON_39', 'Cada 6 horas');
-define('LAN_CRON_40', 'Todos os dias');
-define('LAN_CRON_41', 'Todos os meses');
-define('LAN_CRON_42', 'Todos os dias da semana');
-define('LAN_CRON_50', 'Minuto(s):');
-define('LAN_CRON_51', 'Hora(s):');
-define('LAN_CRON_52', 'Dia(s):');
-define('LAN_CRON_53', 'Mês(es):');
-define('LAN_CRON_54', 'Dia(s) da semana:');
-define('LAN_CRON_55', 'Cópia de segurança da base de dados falhou');
-define('LAN_CRON_56', 'Cópia de segurança da base de dados completada');
-define('LAN_CRON_61', 'Gerar nova palavra passe do cron');
-define('LAN_CRON_62', 'A executar a função da configuração [b][x][/b]');
-define('LAN_CRON_63', 'Função da configuração [b][x][/b] NÃO encontrada.');
-define('LAN_CRON_64', 'Um administrador pode automatizar tarefas utilizando as Tarefas Agendadas do e107.[br] Nada aqui é executado até que o seu servidor chame o ficheiro [b]cron.php[/b] uma vez por minuto. O separador Configuração mostra como configurar essa acção e fornece-lhe o comando para copiar.[br] No separador Gerir pode editar, eliminar e executar tarefas.[br] Quando edita uma tarefa, pode definir os minutos, horas, dias, mês ou dia da semana em que esta é executada. Utilize * para todos os períodos e a propriedade Activo para activar a tarefa.[br] Nota: Recomenda-se que não elimine as tarefas padrão.[br]');
-define('LAN_CRON_BACKUP', 'Cópia de segurança');
-define('LAN_CRON_LOGGING', 'Registro');
-define('LAN_CRON_RUNNING', 'A executar');
-define('LAN_CRON_65', 'Actualizar repositório de tema git');
-define('LAN_CRON_66', 'Nenhum repositório git encontrado');
-define('LAN_CRON_67', 'Nenhum repositório git encontrado na pasta do tema');
-define('LAN_CRON_SETUP_INTRO', 'O seu servidor tem de chamar o ficheiro [b]cron.php[/b] uma vez por minuto para que as tarefas agendadas sejam executadas. Escolha uma das opções abaixo, copie o que é apresentado para o agendador do seu servidor e utilize apenas uma opção, caso contrário as tarefas pendentes serão executadas duas vezes.');
-define('LAN_CRON_SETUP_HTTP_TITLE', 'Pedido Web');
-define('LAN_CRON_SETUP_HTTP_WHY', 'O seu agendador acede a um URL a cada minuto. É executado sob a versão do PHP seleccionada para este site, não necessita de permissões de ficheiros e funciona tanto com tarefas cron do painel de controlo como com serviços de cron externos.');
-define('LAN_CRON_SETUP_CLI_TITLE', 'Linha de comandos PHP');
-define('LAN_CRON_SETUP_CLI_WHY', 'O seu agendador executa o interpretador PHP sobre o ficheiro cron.php. É executado sob o binário PHP indicado no comando, pelo que deve manter o comando alinhado com a versão do PHP do site.');
-define('LAN_CRON_SETUP_SHEBANG_TITLE', 'Script de shell');
-define('LAN_CRON_SETUP_SHEBANG_WHY', 'O seu agendador executa o cron.php directamente e a sua primeira linha escolhe o binário php que estiver no PATH. O ficheiro tem de ser executável e o PATH do cron é reduzido, pelo que poderá não encontrar nenhum php ou utilizar a versão errada.');
-define('LAN_CRON_SETUP_COMMAND_LABEL', 'Comando (cole na tarefa cron do seu painel de controlo)');
-define('LAN_CRON_SETUP_CRONTAB_LABEL', 'Linha do crontab (executa a cada minuto)');
-define('LAN_CRON_SETUP_URL_LABEL', 'URL (para serviços de cron externos, tais como o cron-job.org ou o EasyCron)');
-define('LAN_CRON_SETUP_WINDOWS_COMMAND_LABEL', 'Comando (para uma acção do Programador de Tarefas do Windows)');
-define('LAN_CRON_SETUP_SCHTASKS_LABEL', 'Criar a tarefa de uma só vez (linha de comandos como administrador)');
-define('LAN_CRON_SETUP_RECOMMENDED', 'Recomendado');
-define('LAN_CRON_SETUP_PANEL_HOWTO', 'No cPanel, DirectAdmin ou Plesk, abra a página de tarefas cron e adicione uma tarefa que seja executada a cada minuto com este comando. Sem um painel de controlo, execute [b]crontab -e[/b] e adicione a linha do crontab.');
-define('LAN_CRON_SETUP_WGET_LABEL', 'Com wget em vez de curl');
-define('LAN_CRON_SETUP_HTTP_FALLBACK_NOTE', 'Se o seu servidor não conseguir aceder ao URL do próprio site (alguns fornecedores de alojamento bloqueiam essa acção), utilize antes a opção da linha de comandos PHP.');
-define('LAN_CRON_SETUP_PHP_FOUND', 'O PHP foi encontrado em [x].');
-define('LAN_CRON_SETUP_PHP_NOT_FOUND', 'Não foi possível verificar nenhum binário PHP, pelo que o comando assume que o [b]php[/b] está no PATH. Peça ao seu fornecedor de alojamento o caminho para o binário de linha de comandos do PHP [x] caso não esteja.');
-define('LAN_CRON_SETUP_OPEN_BASEDIR_NOTE', 'A directiva open_basedir impediu a verificação dos binários PHP.');
-define('LAN_CRON_SETUP_EXECUTABLE', 'O ficheiro cron.php é executável.');
-define('LAN_CRON_SETUP_NOT_EXECUTABLE', 'O ficheiro cron.php não é executável. Torne-o executável primeiro:');
-define('LAN_CRON_SETUP_REGENERATE_WARNING', 'Gerar um novo token invalida o comando que já configurou. Copie o novo comando para o seu agendador de seguida.');
-define('LAN_CRON_REFUSED_SUMMARY', '[x] pedido(s) ao ficheiro cron.php foram recusados desde [y], o último às [z].');
-define('LAN_CRON_REFUSED_LAST_FROM', 'O último teve origem em [x].');
-define('LAN_CRON_REFUSED_TOKEN_INCORRECT', 'Continham um token que não corresponde.');
-define('LAN_CRON_REFUSED_TOKEN_MISSING', 'Não continham nenhum token.');
-define('LAN_CRON_REFUSED_COPY_AGAIN', 'Copie o comando novamente a partir do separador [x].');
-define('LAN_CRON_NEVER_REPORTED', 'Nenhuma tarefa agendada comunicou ainda. Siga as instruções do separador [x] para agendar o ficheiro cron.php no seu servidor.');
-define('LAN_CRON_LASTRUN_HTTP', 'por HTTP');
-define('LAN_CRON_LASTRUN_HTTP_FROM', 'por HTTP a partir de [x]');
-define('LAN_CRON_LASTRUN_CLI', 'a partir da linha de comandos');
-define('LAN_CRON_SETUP_DETECTED_ENVIRONMENT', 'Ambiente detectado: [x]');
-define('LAN_CRON_SETUP_OPEN_PANEL', 'Abrir [x]');
-define('LAN_CRON_SETUP_CONTROL_PANEL', 'Painel de controlo');
-define('LAN_CRON_SETUP_SCHTASKS_ACCOUNT_NOTE', 'O Programador de Tarefas executa o comando com a conta que escolher; utilize uma conta que consiga ler os ficheiros do site.');
-define('LAN_CRON_SETUP_CURL_EXE_NOTE', 'O curl.exe vem incluído no Windows 10 e versões posteriores; em sistemas mais antigos, utilize a opção da linha de comandos PHP.');
-define('LAN_CRON_TOKEN_REGENERATED', 'Foi gerado um novo token de cron. Actualize o comando no agendador do seu servidor.');
-define('LAN_CRON_SCHEDULE_REFUSED', 'O agendamento não foi guardado porque contém um valor que não consta das respectivas listas.');
+
+return [
+    'PAGE_NAME' => "Agendar Tarefas",
+    'LAN_CRON_M_02' => "Refrescar",
+    'LAN_CRON_M_SETUP' => "Configuração",
+    'LAN_CRON_2' => "Função",
+    'LAN_CRON_3' => "Aba",
+    'LAN_CRON_4' => "Última execução",
+    'LAN_CRON_01_1' => "Endereço electrónico de teste",
+    'LAN_CRON_01_2' => "Envie um endereço electrónico de teste para [eml].",
+    'LAN_CRON_01_3' => "Recomendado para testar o sistema de agendamento.",
+    'LAN_CRON_02_1' => "Fila de mensagens",
+    'LAN_CRON_02_2' => "Fila de mensagens do processo.",
+    'LAN_CRON_03_1' => "Correio Bounce cheque",
+    'LAN_CRON_03_2' => "Verifique e-mails bounced.",
+    'LAN_CRON_04_1' => "Proibição Retrigger Check",
+    'LAN_CRON_04_2' => "Processo retriggers de salto.",
+    'LAN_CRON_04_3' => "Somente é necessário quando o disparo de proibições habilitadas.",
+    'LAN_CRON_05_1' => "Cópia de segurança de banco de dados",
+    'LAN_CRON_05_2' => "Fazer cópia de segurança do banco de dados do sistema para",
+    'LAN_CRON_06_1' => "Accionador de proibição de processo",
+    'LAN_CRON_6' => "Não podia importar Prefs",
+    'LAN_CRON_7' => "Não podia importar configurações de temporização",
+    'LAN_CRON_8' => "Configurações de temporização importados para",
+    'LAN_CRON_9' => "[x] minutos e [y] segundos atrás.",
+    'LAN_CRON_10' => "[y] segundos atrás.",
+    'LAN_CRON_11' => "Crons ativo",
+    'LAN_CRON_12' => "Última atualização de cron",
+    'LAN_CRON_20_1' => "Seleção para atualização de e107",
+    'LAN_CRON_20_2' => "Verifique e107.org para atualizações de núcleo",
+    'LAN_CRON_20_3' => "Recomendado para manter o sistema atualizado.",
+    'LAN_CRON_20_4' => "Atualizar este repositório Git",
+    'LAN_CRON_20_5' => "Atualize esta instalação do e107 com os arquivos mais recentes do github.",
+    'LAN_CRON_20_6' => "Recomendado para desenvolvedores somente.",
+    'LAN_CRON_20_8' => "Pode causar instabilidade do site!",
+    'LAN_CRON_30' => "Cada minuto",
+    'LAN_CRON_31' => "Todos os outros minutos",
+    'LAN_CRON_32' => "Cada 5 minutos",
+    'LAN_CRON_33' => "Cada 10 minutos",
+    'LAN_CRON_34' => "A cada 15 minutos",
+    'LAN_CRON_35' => "Cada 30 minutos",
+    'LAN_CRON_36' => "Cada hora",
+    'LAN_CRON_37' => "Todas as outras horas",
+    'LAN_CRON_38' => "Cada 3 horas",
+    'LAN_CRON_39' => "Cada 6 horas",
+    'LAN_CRON_40' => "Todos os dias",
+    'LAN_CRON_41' => "Todos os meses",
+    'LAN_CRON_42' => "Todos os dias da semana",
+    'LAN_CRON_50' => "Minuto(s):",
+    'LAN_CRON_51' => "Hora(s):",
+    'LAN_CRON_52' => "Dia(s):",
+    'LAN_CRON_53' => "Mês(es):",
+    'LAN_CRON_54' => "Dia(s) da semana:",
+    'LAN_CRON_55' => "Cópia de segurança da base de dados falhou",
+    'LAN_CRON_56' => "Cópia de segurança da base de dados completada",
+    'LAN_CRON_61' => "Gerar nova palavra passe do cron",
+    'LAN_CRON_62' => "A executar a função da configuração [b][x][/b]",
+    'LAN_CRON_63' => "Função da configuração [b][x][/b] NÃO encontrada.",
+    'LAN_CRON_64' => "Um administrador pode automatizar tarefas utilizando as Tarefas Agendadas do e107.[br] Nada aqui é executado até que o seu servidor chame o ficheiro [b]cron.php[/b] uma vez por minuto. O separador Configuração mostra como configurar essa acção e fornece-lhe o comando para copiar.[br] No separador Gerir pode editar, eliminar e executar tarefas.[br] Quando edita uma tarefa, pode definir os minutos, horas, dias, mês ou dia da semana em que esta é executada. Utilize * para todos os períodos e a propriedade Activo para activar a tarefa.[br] Nota: Recomenda-se que não elimine as tarefas padrão.[br]",
+    'LAN_CRON_BACKUP' => "Cópia de segurança",
+    'LAN_CRON_LOGGING' => "Registro",
+    'LAN_CRON_RUNNING' => "A executar",
+    'LAN_CRON_65' => "Actualizar repositório de tema git",
+    'LAN_CRON_66' => "Nenhum repositório git encontrado",
+    'LAN_CRON_67' => "Nenhum repositório git encontrado na pasta do tema",
+    'LAN_CRON_SETUP_INTRO' => "O seu servidor tem de chamar o ficheiro [b]cron.php[/b] uma vez por minuto para que as tarefas agendadas sejam executadas. Escolha uma das opções abaixo, copie o que é apresentado para o agendador do seu servidor e utilize apenas uma opção, caso contrário as tarefas pendentes serão executadas duas vezes.",
+    'LAN_CRON_SETUP_HTTP_TITLE' => "Pedido Web",
+    'LAN_CRON_SETUP_HTTP_WHY' => "O seu agendador acede a um URL a cada minuto. É executado sob a versão do PHP seleccionada para este site, não necessita de permissões de ficheiros e funciona tanto com tarefas cron do painel de controlo como com serviços de cron externos.",
+    'LAN_CRON_SETUP_CLI_TITLE' => "Linha de comandos PHP",
+    'LAN_CRON_SETUP_CLI_WHY' => "O seu agendador executa o interpretador PHP sobre o ficheiro cron.php. É executado sob o binário PHP indicado no comando, pelo que deve manter o comando alinhado com a versão do PHP do site.",
+    'LAN_CRON_SETUP_SHEBANG_TITLE' => "Script de shell",
+    'LAN_CRON_SETUP_SHEBANG_WHY' => "O seu agendador executa o cron.php directamente e a sua primeira linha escolhe o binário php que estiver no PATH. O ficheiro tem de ser executável e o PATH do cron é reduzido, pelo que poderá não encontrar nenhum php ou utilizar a versão errada.",
+    'LAN_CRON_SETUP_COMMAND_LABEL' => "Comando (cole na tarefa cron do seu painel de controlo)",
+    'LAN_CRON_SETUP_CRONTAB_LABEL' => "Linha do crontab (executa a cada minuto)",
+    'LAN_CRON_SETUP_URL_LABEL' => "URL (para serviços de cron externos, tais como o cron-job.org ou o EasyCron)",
+    'LAN_CRON_SETUP_WINDOWS_COMMAND_LABEL' => "Comando (para uma acção do Programador de Tarefas do Windows)",
+    'LAN_CRON_SETUP_SCHTASKS_LABEL' => "Criar a tarefa de uma só vez (linha de comandos como administrador)",
+    'LAN_CRON_SETUP_RECOMMENDED' => "Recomendado",
+    'LAN_CRON_SETUP_PANEL_HOWTO' => "No cPanel, DirectAdmin ou Plesk, abra a página de tarefas cron e adicione uma tarefa que seja executada a cada minuto com este comando. Sem um painel de controlo, execute [b]crontab -e[/b] e adicione a linha do crontab.",
+    'LAN_CRON_SETUP_WGET_LABEL' => "Com wget em vez de curl",
+    'LAN_CRON_SETUP_HTTP_FALLBACK_NOTE' => "Se o seu servidor não conseguir aceder ao URL do próprio site (alguns fornecedores de alojamento bloqueiam essa acção), utilize antes a opção da linha de comandos PHP.",
+    'LAN_CRON_SETUP_PHP_FOUND' => "O PHP foi encontrado em [x].",
+    'LAN_CRON_SETUP_PHP_NOT_FOUND' => "Não foi possível verificar nenhum binário PHP, pelo que o comando assume que o [b]php[/b] está no PATH. Peça ao seu fornecedor de alojamento o caminho para o binário de linha de comandos do PHP [x] caso não esteja.",
+    'LAN_CRON_SETUP_OPEN_BASEDIR_NOTE' => "A directiva open_basedir impediu a verificação dos binários PHP.",
+    'LAN_CRON_SETUP_EXECUTABLE' => "O ficheiro cron.php é executável.",
+    'LAN_CRON_SETUP_NOT_EXECUTABLE' => "O ficheiro cron.php não é executável. Torne-o executável primeiro:",
+    'LAN_CRON_SETUP_REGENERATE_WARNING' => "Gerar um novo token invalida o comando que já configurou. Copie o novo comando para o seu agendador de seguida.",
+    'LAN_CRON_REFUSED_SUMMARY' => "[x] pedido(s) ao ficheiro cron.php foram recusados desde [y], o último às [z].",
+    'LAN_CRON_REFUSED_LAST_FROM' => "O último teve origem em [x].",
+    'LAN_CRON_REFUSED_TOKEN_INCORRECT' => "Continham um token que não corresponde.",
+    'LAN_CRON_REFUSED_TOKEN_MISSING' => "Não continham nenhum token.",
+    'LAN_CRON_REFUSED_COPY_AGAIN' => "Copie o comando novamente a partir do separador [x].",
+    'LAN_CRON_NEVER_REPORTED' => "Nenhuma tarefa agendada comunicou ainda. Siga as instruções do separador [x] para agendar o ficheiro cron.php no seu servidor.",
+    'LAN_CRON_LASTRUN_HTTP' => "por HTTP",
+    'LAN_CRON_LASTRUN_HTTP_FROM' => "por HTTP a partir de [x]",
+    'LAN_CRON_LASTRUN_CLI' => "a partir da linha de comandos",
+    'LAN_CRON_SETUP_DETECTED_ENVIRONMENT' => "Ambiente detectado: [x]",
+    'LAN_CRON_SETUP_OPEN_PANEL' => "Abrir [x]",
+    'LAN_CRON_SETUP_CONTROL_PANEL' => "Painel de controlo",
+    'LAN_CRON_SETUP_SCHTASKS_ACCOUNT_NOTE' => "O Programador de Tarefas executa o comando com a conta que escolher; utilize uma conta que consiga ler os ficheiros do site.",
+    'LAN_CRON_SETUP_CURL_EXE_NOTE' => "O curl.exe vem incluído no Windows 10 e versões posteriores; em sistemas mais antigos, utilize a opção da linha de comandos PHP.",
+    'LAN_CRON_TOKEN_REGENERATED' => "Foi gerado um novo token de cron. Actualize o comando no agendador do seu servidor.",
+    'LAN_CRON_SCHEDULE_REFUSED' => "O agendamento não foi guardado porque contém um valor que não consta das respectivas listas.",
+];

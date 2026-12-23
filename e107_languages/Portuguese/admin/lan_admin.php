@@ -1,456 +1,449 @@
 <?php
-/*
-+---------------------------------------------------------------+
-|        e107 website content management system Portuguese Language File
-|        Released under the terms and conditions of the
-|        GNU General Public License (http://gnu.org).
-|        Last Modified: 2026/12/20 20:54:21
-|
-+---------------------------------------------------------------+
-*/
 
-define('ADLAN_0', 'Notícias');
-define('ADLAN_1', 'Gerir itens de notícias');
-define('ADLAN_2', 'Criar item de notícias');
-define('ADLAN_3', 'Lista de itens de notícias');
-define('ADLAN_3a', 'Configurações de notícias');
-define('ADLAN_5', 'Editar preferências do Site');
-define('ADLAN_6', 'Gestor de menu');
-define('ADLAN_7', 'Alterar a ordem dos seus menus');
-define('ADLAN_8', 'Administradores');
-define('ADLAN_9', 'Adicionar/apagar os administradores do site');
-define('ADLAN_10', 'Senha de admin');
-define('ADLAN_11', 'Alterar a sua senha');
-define('ADLAN_12', 'Documentos');
-define('ADLAN_13', 'Documentação do sistema');
-define('ADLAN_25', 'Gerir Downloads');
-define('ADLAN_28', 'Mensagem de boas vindas');
-define('ADLAN_29', 'Mensagem de boas vindas fixa');
-define('ADLAN_30', 'Gestor de arquivos');
-define('ADLAN_31', 'Gerir/enviar arquivos');
-define('ADLAN_34', 'Lista de banidos');
-define('ADLAN_35', 'Visitantes banidos');
-define('ADLAN_36', 'Utilizadores');
-define('ADLAN_37', 'Gerir membros do site');
-define('ADLAN_38', 'Classes de utilizador');
-define('ADLAN_39', 'Criar/editar classes de utilizador');
-define('ADLAN_40', 'Manutenção');
-define('ADLAN_41', 'Desactivar site para manutenção');
-define('ADLAN_42', 'Páginas/Menus');
-define('ADLAN_43', 'Criar itens de menu');
-define('ADLAN_44', 'Banco de dados');
-define('ADLAN_45', 'Utilitários de banco de dados');
-define('ADLAN_47', 'Bem-vindo');
-define('ADLAN_48', 'Ligado');
-define('ADLAN_49', 'administrador do site principal');
-define('ADLAN_51', 'Efetue o entrar para aceder à área de administração');
-define('ADLAN_52', 'Primeira página de admin');
-define('ADLAN_53', 'Sair da área de administração');
-define('ADLAN_58', 'Ìcones de emoção');
-define('ADLAN_59', 'Configurar os ícones de emoção');
-define('ADLAN_60', 'Primeira página');
-define('ADLAN_61', 'Configurar o conteúdo da primeira página');
-define('ADLAN_66', 'Meta Tags');
-define('ADLAN_67', 'Adicionar/editar metatags local');
-define('ADLAN_68', 'Informação do PHP');
-define('ADLAN_69', 'Página de informações do PHP');
-define('ADLAN_72', 'Envios públicos');
-define('ADLAN_73', 'Configurar o envio de arquivos públicos');
-define('ADLAN_74', 'Cache');
-define('ADLAN_75', 'Estatuto do cache de conjunto');
-define('ADLAN_78', 'Campos extra do utilizador');
-define('ADLAN_79', 'Edite os campos extra do utilizador');
-define('ADLAN_86', 'Proibido');
-define('ADLAN_87', 'Acesso negado!');
-define('ADLAN_89', 'Nome de admin');
-define('ADLAN_90', 'Senha de admin');
-define('ADLAN_91', 'Iniciar sessão');
-define('ADLAN_92', 'Efetue o entrar para prosseguir para a área de administração...');
-define('ADLAN_93', 'Mostrar funções de Admin');
-define('ADLAN_95', 'Gestão de plugin');
-define('ADLAN_98', 'Gestor de plugins');
-define('ADLAN_99', 'Clique aqui para instalar, manter e configurar plugins que fornecem recursos adicionais em seu site.');
-define('ADLAN_102', 'Há mais de 30 dias que você mudou a senha de administrador principal-');
-define('ADLAN_103', 'Clique aqui para alterar agora');
-define('ADLAN_104', 'Segurança');
-define('ADLAN_105', 'Imagens');
-define('ADLAN_106', 'Configurações de imagem');
-define('ADLAN_110', 'Membros registados');
-define('ADLAN_111', 'Membros não verificados');
-define('ADLAN_112', 'Utilizadores banidos');
-define('ADLAN_116', 'Registo de admin...');
-define('ADLAN_117', 'Mostrar todas as entradas');
-define('ADLAN_118', 'Limpar registo');
-define('ADLAN_119', 'Links apresentados não verificados');
-define('ADLAN_120', 'Há uma atualização de banco de dados disponível, por favor clique no botão para instalar...');
-define('ADLAN_121', 'Instalar');
-define('ADLAN_122', 'Uma nova actualização está pronta para instalar! Clique para descomprimir e instalar v [x]');
-define('ADLAN_132', 'Língua');
-define('ADLAN_133', 'padrão');
-define('ADLAN_135', 'Registo de admin');
-define('ADLAN_136', 'Correio');
-define('ADLAN_137', 'Configurações de endereço electrónico e saida de endereço electrónico');
-define('ADLAN_138', 'Links do site');
-define('ADLAN_139', 'Adicionar/editar/apagar ligações');
-define('ADLAN_140', 'Gestor de temas');
-define('ADLAN_141', 'Clique aqui para instalar e configurar temas, que controlam a aparência do seu site.');
-define('ADLAN_143', 'Configuração de pesquisa');
-define('ADLAN_144', 'Você está em modo de exibição simples, para alternar para modo de exibição avançado');
-define('ADLAN_145', 'Clique aqui');
-define('ADLAN_146', 'Logons com falha');
-define('ADLAN_147', 'Inspetor de arquivo');
-define('ADLAN_148', 'Varredura de arquivos do site');
-define('ADLAN_149', 'Informe');
-define('ADLAN_150', 'Notificações de Endereço electrónico');
-define('ADLAN_151', 'Principal');
-define('ADLAN_153', 'Área de administração');
-define('ADLAN_154', 'Erro de entrar em contato com o Sourceforge para verificar se há nova versão');
-define('ADLAN_155', 'Logs do sistema');
-define('ADLAN_156', 'Log de admin, auditoria de utilizador, log de rolamento');
-define('ADLAN_157', 'Agendar tarefas');
-define('ADLAN_158', 'Cron Jobs e manutenção automatizada');
-define('ADLAN_159', 'Configuração de URL');
-define('ADLAN_160', 'Configurar URLs do Site');
-define('ADLAN_161', 'Campos personalizados?');
-define('ADLAN_162', 'Uma versão mais recente do tema do sseu site está disponível:');
-define('ADLAN_163', 'Uma versão mais recente de um plugin instalado está disponível:');
-define('ADLAN_164', 'Entrada com sucesso como [x]');
-define('ADLAN_165', 'Desenvolvido por e107');
-define('ADLAN_166', 'Voltar ao sítio web');
-define('ADLAN_167', 'Mailshots pendentes');
-define('ADLAN_168', 'Visitantes');
-define('ADLAN_169', 'Visitantes únicos');
-define('ADLAN_170', 'Estas estatísticas são apenas para efeitos de demonstração.');
-define('ADLAN_171', 'Instalar o plugin de estatísticas do site');
-define('ADLAN_185', 'Alternar barra lateral');
-define('ADLAN_186', 'Os seguintes arquivos antigos podem ser excluídos com segurança do seu sistema:');
-define('ADLAN_187', 'Incapaz de criar [x]. Verifique suas permissões de pasta.');
-define('ADLAN_188', 'A sua configuração de fuso horário [x] é inválida. Foi redefinido para UTC. Para modificar, vá para Admin -> Preferências -> Opções de exibição de data.');
-define('ADLAN_189', 'Os seguintes plug-ins não são compatíveis com esta versão do e107 e devem ser desinstalados:');
-define('ADLAN_190', 'Necessita ajuda?');
-define('ADLAN_191', 'Ligue-se á nossa comunidade para [suporte gratuito] com qualquer problema de actualização que você possa encontrar.');
-define('ADLAN_192', 'Ligue-se á nossa comunidade para [suporte gratuito] com quaisquer problemas que você possa encontrar com o e107 .');
-define('ADLAN_193', 'A pasta [x] não tem autorização de escrita. Por favor corrija antes de continuar.');
-define('ADLAN_194', 'Detectada pasta de avatares antiga. Certifique-se de que [x]avatars/ tem permissões de escrita. Corrija antes de continuar.');
-define('ADLAN_195', 'Antiga pasta movida para a pasta de cópias de segurança');
-define('ADLAN_CL_2', 'utilizadores');
-define('ADLAN_CL_3', 'Conteúdo');
-define('ADLAN_CL_4', 'Comentários');
-define('ADLAN_CL_5', 'Arquivos');
-define('ADLAN_CL_6', 'Ferramentas');
-define('ADLAN_CL_7', 'Plugins');
-define('ADLAN_CL_8', 'Misc');
-define('ADLAN_LAT_1', 'Mais recentes');
-define('ADLAN_LAT_2', 'Itens de notícias enviado');
-define('ADLAN_LAT_5', 'Links apresentados');
-define('ADLAN_LAT_6', 'publicações do fórum denunciados');
-define('ADLAN_LAT_7', 'Envio de arquivos');
-define('ADLAN_LAT_8', 'Existem mensagens de administrador moderado');
-define('ADLAN_LAT_9', 'Comentários pendentes');
-define('ADLAN_ERR_3', 'Há um ou mais arquivos em seus diretórios de carregamento públicos que não estão na sua lista de tipos de arquivos permitidos carregar. Isto podem ter sido colocados aqui por um invasor, e se assim deve ser removido [b] imediatamente [/ b]. Você deveria [b] não [/ b] abrir esses arquivos como este pode executar qualquer código malicioso, o arquivo pode conter; por exemplo, não abri-los com o seu navegador.
+return [
+    'ADLAN_0' => "Notícias",
+    'ADLAN_1' => "Gerir itens de notícias",
+    'ADLAN_2' => "Criar item de notícias",
+    'ADLAN_3' => "Lista de itens de notícias",
+    'ADLAN_3a' => "Configurações de notícias",
+    'ADLAN_5' => "Editar preferências do Site",
+    'ADLAN_6' => "Gestor de menu",
+    'ADLAN_7' => "Alterar a ordem dos seus menus",
+    'ADLAN_8' => "Administradores",
+    'ADLAN_9' => "Adicionar/apagar os administradores do site",
+    'ADLAN_10' => "Senha de admin",
+    'ADLAN_11' => "Alterar a sua senha",
+    'ADLAN_12' => "Documentos",
+    'ADLAN_13' => "Documentação do sistema",
+    'ADLAN_25' => "Gerir Downloads",
+    'ADLAN_28' => "Mensagem de boas vindas",
+    'ADLAN_29' => "Mensagem de boas vindas fixa",
+    'ADLAN_30' => "Gestor de arquivos",
+    'ADLAN_31' => "Gerir/enviar arquivos",
+    'ADLAN_34' => "Lista de banidos",
+    'ADLAN_35' => "Visitantes banidos",
+    'ADLAN_36' => "Utilizadores",
+    'ADLAN_37' => "Gerir membros do site",
+    'ADLAN_38' => "Classes de utilizador",
+    'ADLAN_39' => "Criar/editar classes de utilizador",
+    'ADLAN_40' => "Manutenção",
+    'ADLAN_41' => "Desactivar site para manutenção",
+    'ADLAN_42' => "Páginas/Menus",
+    'ADLAN_43' => "Criar itens de menu",
+    'ADLAN_44' => "Banco de dados",
+    'ADLAN_45' => "Utilitários de banco de dados",
+    'ADLAN_47' => "Bem-vindo",
+    'ADLAN_48' => "Ligado",
+    'ADLAN_49' => "administrador do site principal",
+    'ADLAN_51' => "Efetue o entrar para aceder à área de administração",
+    'ADLAN_52' => "Primeira página de admin",
+    'ADLAN_53' => "Sair da área de administração",
+    'ADLAN_58' => "Ìcones de emoção",
+    'ADLAN_59' => "Configurar os ícones de emoção",
+    'ADLAN_60' => "Primeira página",
+    'ADLAN_61' => "Configurar o conteúdo da primeira página",
+    'ADLAN_66' => "Meta Tags",
+    'ADLAN_67' => "Adicionar/editar metatags local",
+    'ADLAN_68' => "Informação do PHP",
+    'ADLAN_69' => "Página de informações do PHP",
+    'ADLAN_72' => "Envios públicos",
+    'ADLAN_73' => "Configurar o envio de arquivos públicos",
+    'ADLAN_74' => "Cache",
+    'ADLAN_75' => "Estatuto do cache de conjunto",
+    'ADLAN_78' => "Campos extra do utilizador",
+    'ADLAN_79' => "Edite os campos extra do utilizador",
+    'ADLAN_86' => "Proibido",
+    'ADLAN_87' => "Acesso negado!",
+    'ADLAN_89' => "Nome de admin",
+    'ADLAN_90' => "Senha de admin",
+    'ADLAN_91' => "Iniciar sessão",
+    'ADLAN_92' => "Efetue o entrar para prosseguir para a área de administração...",
+    'ADLAN_93' => "Mostrar funções de Admin",
+    'ADLAN_95' => "Gestão de plugin",
+    'ADLAN_98' => "Gestor de plugins",
+    'ADLAN_99' => "Clique aqui para instalar, manter e configurar plugins que fornecem recursos adicionais em seu site.",
+    'ADLAN_102' => "Há mais de 30 dias que você mudou a senha de administrador principal-",
+    'ADLAN_103' => "Clique aqui para alterar agora",
+    'ADLAN_104' => "Segurança",
+    'ADLAN_105' => "Imagens",
+    'ADLAN_106' => "Configurações de imagem",
+    'ADLAN_110' => "Membros registados",
+    'ADLAN_111' => "Membros não verificados",
+    'ADLAN_112' => "Utilizadores banidos",
+    'ADLAN_116' => "Registo de admin...",
+    'ADLAN_117' => "Mostrar todas as entradas",
+    'ADLAN_118' => "Limpar registo",
+    'ADLAN_119' => "Links apresentados não verificados",
+    'ADLAN_120' => "Há uma atualização de banco de dados disponível, por favor clique no botão para instalar...",
+    'ADLAN_121' => "Instalar",
+    'ADLAN_122' => "Uma nova actualização está pronta para instalar! Clique para descomprimir e instalar v [x]",
+    'ADLAN_132' => "Língua",
+    'ADLAN_133' => "padrão",
+    'ADLAN_135' => "Registo de admin",
+    'ADLAN_136' => "Correio",
+    'ADLAN_137' => "Configurações de endereço electrónico e saida de endereço electrónico",
+    'ADLAN_138' => "Links do site",
+    'ADLAN_139' => "Adicionar/editar/apagar ligações",
+    'ADLAN_140' => "Gestor de temas",
+    'ADLAN_141' => "Clique aqui para instalar e configurar temas, que controlam a aparência do seu site.",
+    'ADLAN_143' => "Configuração de pesquisa",
+    'ADLAN_144' => "Você está em modo de exibição simples, para alternar para modo de exibição avançado",
+    'ADLAN_145' => "Clique aqui",
+    'ADLAN_146' => "Logons com falha",
+    'ADLAN_147' => "Inspetor de arquivo",
+    'ADLAN_148' => "Varredura de arquivos do site",
+    'ADLAN_149' => "Informe",
+    'ADLAN_150' => "Notificações de Endereço electrónico",
+    'ADLAN_151' => "Principal",
+    'ADLAN_153' => "Área de administração",
+    'ADLAN_154' => "Erro de entrar em contato com o Sourceforge para verificar se há nova versão",
+    'ADLAN_155' => "Logs do sistema",
+    'ADLAN_156' => "Log de admin, auditoria de utilizador, log de rolamento",
+    'ADLAN_157' => "Agendar tarefas",
+    'ADLAN_158' => "Cron Jobs e manutenção automatizada",
+    'ADLAN_159' => "Configuração de URL",
+    'ADLAN_160' => "Configurar URLs do Site",
+    'ADLAN_161' => "Campos personalizados?",
+    'ADLAN_162' => "Uma versão mais recente do tema do sseu site está disponível:",
+    'ADLAN_163' => "Uma versão mais recente de um plugin instalado está disponível:",
+    'ADLAN_164' => "Entrada com sucesso como [x]",
+    'ADLAN_165' => "Desenvolvido por e107",
+    'ADLAN_166' => "Voltar ao sítio web",
+    'ADLAN_167' => "Mailshots pendentes",
+    'ADLAN_168' => "Visitantes",
+    'ADLAN_169' => "Visitantes únicos",
+    'ADLAN_170' => "Estas estatísticas são apenas para efeitos de demonstração.",
+    'ADLAN_171' => "Instalar o plugin de estatísticas do site",
+    'ADLAN_185' => "Alternar barra lateral",
+    'ADLAN_186' => "Os seguintes arquivos antigos podem ser excluídos com segurança do seu sistema:",
+    'ADLAN_187' => "Incapaz de criar [x]. Verifique suas permissões de pasta.",
+    'ADLAN_188' => "A sua configuração de fuso horário [x] é inválida. Foi redefinido para UTC. Para modificar, vá para Admin -> Preferências -> Opções de exibição de data.",
+    'ADLAN_189' => "Os seguintes plug-ins não são compatíveis com esta versão do e107 e devem ser desinstalados:",
+    'ADLAN_190' => "Necessita ajuda?",
+    'ADLAN_191' => "Ligue-se á nossa comunidade para [suporte gratuito] com qualquer problema de actualização que você possa encontrar.",
+    'ADLAN_192' => "Ligue-se á nossa comunidade para [suporte gratuito] com quaisquer problemas que você possa encontrar com o e107 .",
+    'ADLAN_193' => "A pasta [x] não tem autorização de escrita. Por favor corrija antes de continuar.",
+    'ADLAN_194' => "Detectada pasta de avatares antiga. Certifique-se de que [x]avatars/ tem permissões de escrita. Corrija antes de continuar.",
+    'ADLAN_195' => "Antiga pasta movida para a pasta de cópias de segurança",
+    'ADLAN_CL_2' => "utilizadores",
+    'ADLAN_CL_3' => "Conteúdo",
+    'ADLAN_CL_4' => "Comentários",
+    'ADLAN_CL_5' => "Arquivos",
+    'ADLAN_CL_6' => "Ferramentas",
+    'ADLAN_CL_7' => "Plugins",
+    'ADLAN_CL_8' => "Misc",
+    'ADLAN_LAT_1' => "Mais recentes",
+    'ADLAN_LAT_2' => "Itens de notícias enviado",
+    'ADLAN_LAT_5' => "Links apresentados",
+    'ADLAN_LAT_6' => "publicações do fórum denunciados",
+    'ADLAN_LAT_7' => "Envio de arquivos",
+    'ADLAN_LAT_8' => "Existem mensagens de administrador moderado",
+    'ADLAN_LAT_9' => "Comentários pendentes",
+    'ADLAN_ERR_3' => "Há um ou mais arquivos em seus diretórios de carregamento públicos que não estão na sua lista de tipos de arquivos permitidos carregar. Isto podem ter sido colocados aqui por um invasor, e se assim deve ser removido [b] imediatamente [/ b]. Você deveria [b] não [/ b] abrir esses arquivos como este pode executar qualquer código malicioso, o arquivo pode conter; por exemplo, não abri-los com o seu navegador.
 
 Se você reconhece esses arquivos como sendo legítimo, é provável que o tipo de arquivo não está na lista de tipos de arquivos permitidos por algum motivo, e você precisará re-adicioná-lo (ver admin => carregamentos). Você não deve permitir o carregamento de. html,. txt, etc, como um invasor pode fazer carregamento de um arquivo deste tipo, que inclui o javascript malicioso. Você deve também, naturalmente, não permitir o carregamento de arquivos. php ou qualquer outro tipo de script executável.
 
-Abaixo está a lista de arquivos que pode ser potencialmente maliciosos:');
-define('LAN_CREATE', 'Criar');
-define('LAN_MANAGE', 'Gerir');
-define('LAN_UPDATE', 'Atualização');
-define('LAN_UPDATES', 'Actualizações');
-define('LAN_INSTALLED', 'Instalado');
-define('LAN_LAST_UPDATED', 'Ultima actualização');
-define('LAN_UPDATE_AVAILABLE', 'Actualização disponível');
-define('LAN_ADD', 'Adicionar');
-define('LAN_REMOVE', 'Remover');
-define('LAN_ADD_MORE', 'Adicionar mais');
-define('LAN_MULTIPLE_CHOICE', 'Escolha múltipla');
-define('LAN_SAVE', 'Salvar');
-define('LAN_SAVED', 'Salvou');
-define('LAN_SETSAVED', 'Suas configurações foram salvas');
-define('LAN_NOCHANGE_NOTSAVED', 'Nada mudou - não salvo');
-define('LAN_CONFIRMDEL', 'Por favor, confirme que você deseja excluir');
-define('LAN_ERRORS', 'Erros');
-define('LAN_MESSAGES', 'Mensagens');
-define('LAN_DATA', 'Data');
-define('LAN_OPTIONS', 'Opções');
-define('LAN_BASIC_OPTIONS', 'Opções básicas');
-define('LAN_PREFS', 'Preferências');
-define('LAN_DELETED', 'Excluído com êxito');
-define('LAN_UPDATED', 'Actualizado com sucesso');
-define('LAN_CREATED', 'Criado com êxito');
-define('LAN_CREATED_FAILED', 'Criação sem sucesso');
-define('LAN_DELETED_FAILED', 'Exclusão sem sucesso');
-define('LAN_UPDATED_FAILED', 'Actualização sem sucesso');
-define('LAN_NO_CHANGE', 'Nada actualizado pois não foram feitas alterações.');
-define('LAN_TRY_AGAIN', 'Por favor, tente novamente.');
-define('LAN_NEVER', 'Nunca');
-define('LAN_PRUNE', 'Purgar');
-define('LAN_RESET', 'Reiniciar');
-define('LAN_CLEAR', 'Limpo');
-define('LAN_ADD_ALL', 'Adicionar todos');
-define('LAN_CLEAR_ALL', 'Limpar todos');
-define('LAN_CLICK_HERE', 'CLIQUE AQUI');
-define('LAN_UNKNOWN', 'Desconhecido');
-define('LAN_ALL', 'Todos');
-define('LAN_IMPORT', 'Importação');
-define('LAN_NOTWRITABLE', 'não é gravável, você precisa CHMOD 777 no arquivo ou pasta primeiro.');
-define('LAN_NOTREADABLE', 'Ilegivel');
-define('LAN_MISSING', 'Perdido');
-define('LAN_UNUSED', 'Não usado');
-define('LAN_SESSION', 'Sessão');
-define('LAN_TOOLTIP', 'Dica de contexto');
-define('LAN_TIME', 'Tempo');
-define('LAN_EMPTY', 'Não existem ainda entradas no banco de dados');
-define('LAN_EXISTING', 'Entradas existentes');
-define('LAN_DEFAULT_TABLE_DATA', 'A adicionar dados por defeito á tabela:');
-define('LAN_CONFDELETE', 'Confirme a exclusão');
-define('LAN_PLUGIN', 'Plugin');
-define('LAN_PLUGIN_FOLDER', 'Pasta de plugin');
-define('LAN_THEMES', 'Temas');
-define('LAN_THEME', 'Tema');
-define('LAN_CORE', 'Núcleo');
-define('LAN_LATEST_e107_NEWS', 'Ultimas notícias e107');
-define('LAN_WEBSITE_STATUS', 'Estado do sítio web');
-define('LAN_STATS', 'Estatisticas');
-define('LAN_ONLINE', 'Ligado');
-define('LAN_ORDER', 'Ordem');
-define('LAN_ASC', 'ASC');
-define('LAN_DESC', 'DESC');
-define('LAN_SELECT', 'Selecione...');
-define('LAN_ADMIN', 'Admin');
-define('LAN_ROOT', 'Raiz');
-define('LAN_LINE', 'Linha');
-define('LAN_SHORTCODES', 'Shortcodes');
-define('LAN_DISPLAYOPT', 'Editar as opções de exibição');
-define('LAN_TIMESTAMP', 'Hora');
-define('LAN_PAGE', 'PAGE');
-define('LAN_AGENT', 'AGENT');
-define('LAN_LANG', 'Ling.');
-define('LAN_APPROVE', 'Aprove');
-define('LAN_OPTIONAL', 'opcional');
-define('LAN_INACTIVE', 'Inactivo');
-define('LAN_ACTIVATE', 'Activar');
-define('LAN_ACCEPT', 'Aceitar');
-define('LAN_PASSWORD_WARNING', 'É ALTAMENTE recomendado que [altere a codificação da senha] para o padrão do PHP. (Os hashes de senha serão actualizados automaticamente durante a entradda do utilizador.)');
-define('LAN_PENDING', 'Pendente');
-define('LAN_SUBMITTED', 'Enviado');
-define('LAN_POSTED_BY_X', 'Colocado por [x] [y]');
-define('LAN_VIEW_ALL', 'Ver todas');
-define('LAN_BAN', 'Banido');
-define('LAN_PATH', 'Caminho');
-define('LAN_UPLOAD', 'Enviar ficheiro');
-define('LAN_UPLOADS', 'Carregamentos');
-define('LAN_UPLOAD_IMAGES', 'Enviar imagens');
-define('LAN_UPLOAD_FILES', 'Enviar arquivos');
-define('LAN_UPLOAD_ADDFILE', 'Adicione outro arquivo');
-define('LAN_UPLOAD_CONFIRM', 'Quaisquer alterações não salvas para esta página serão perdidas. Continuar?');
-define('LAN_UPLOAD_777', 'Pasta está ausente ou não gravável, você precisa CHMOD 777 na pasta a seguir antes de fazer carregamento:');
-define('LAN_UPLOAD_SERVEROFF', 'Esta opção está desativada porque o envio de arquivos não está activado no seu servidor');
-define('LAN_WIDTH', 'Largura');
-define('LAN_HEIGHT', 'Altura');
-define('LAN_ON', 'Ligado');
-define('LAN_OFF', 'Desligado');
-define('LAN_DISABLE', 'Desactivar');
-define('LAN_DISABLED', 'Desactivado');
-define('LAN_ENABLE', 'Activar');
-define('LAN_ENABLED', 'Activado');
-define('LAN_BOOL_REVERSE', 'Inverter');
-define('LAN_DETAILS', 'Detalhes');
-define('LAN_NOT_AVAILABLE', 'Não disponível');
-define('LAN_AUTO_GENERATED', 'Criado automaticamente');
-define('LAN_AUTOMATION', 'Automação');
-define('LAN_PRESET_CONFIRMSAVE', 'Salvar os valores atuais do formulário como padrão para esta página?');
-define('LAN_CONFIGURE', 'Configurar');
-define('LAN_NOPERMISSION', 'sem permissões');
-define('LAN_NO_ADMIN_PERMISSION', 'Não tem privilégios de administração para [x]');
-define('LAN_CREDITS', 'Créditos');
-define('LAN_NEWVERSION', 'e107 v[x] Disponível');
-define('LAN_CHECKALL', 'Verificar todos os');
-define('LAN_UNCHECKALL', 'Desmarcar tudo');
-define('LAN_DELCHECKED', 'Excluir verificado');
-define('LAN_USERCLASS', 'Classe do utilizador');
-define('LAN_MANAGER', 'Gestor');
-define('LAN_HELP', 'Ajuda');
-define('LAN_CUSTOM', 'Configuração personalizada');
-define('LAN_MENULAYOUT', 'Configuração do menu');
-define('LAN_MEDIAMANAGER', 'Gestor de media');
-define('LAN_MOREINFO', 'Obter mais informações...');
-define('LAN_COMMENTMAN', 'Gestor de comentários');
-define('LAN_FILTER', 'Filtro');
-define('LAN_STATUS', 'Estatuto');
-define('LAN_URL', 'URL');
-define('LAN_OWNER', 'Proprietário');
-define('LAN_PURCHASE', 'Compra');
-define('LAN_DOWNLOADING', 'A descarregar');
-define('LAN_ID', 'ID');
-define('LAN_TEST', 'Teste');
-define('LAN_VISIBILITY', 'Visibilidade');
-define('LAN_VISIBLE_TO', 'Visivel para');
-define('LAN_PARENT', 'Parente');
-define('LAN_ICON', 'Ícone de');
-define('LAN_LOADING', 'Carregar...');
-define('LAN_RUN', 'Executar');
-define('LAN_SEFURL', 'URL SEF');
-define('LAN_COPY', 'Cópia');
-define('LAN_KEYWORDS', 'Palavras-chave');
-define('LAN_TEMPLATE', 'Modelo');
-define('LAN_TEMPLATES', 'Modelos');
-define('LAN_DEMO_FORBIDDEN', 'Mudanças nesta página não são permitidas em modo demo.');
-define('LAN_COPYRIGHT', 'Direitos autorais');
-define('LAN_MANAGEPERMS', 'Gerir permissões');
-define('LAN_PING', 'Ping');
-define('LAN_START', 'Começando');
-define('LAN_END', 'Final');
-define('LAN_PREVIEW', 'Visualizar');
-define('LAN_CREATE_CATEGORY', 'Criar categoria');
-define('LAN_CREATE_ITEM', 'Criar Item');
-define('LAN_SECURITYL_0', 'Procurando por problemas (nenhum)');
-define('LAN_SECURITYL_5', 'Equilibrado');
-define('LAN_SECURITYL_7', 'Alta');
-define('LAN_SECURITYL_9', 'Paranóico');
-define('LAN_SECURITYL_10', 'Louco');
-define('LAN_BATCH_LABEL_SELECTED', 'Com o seleccionado...');
-define('LAN_BATCH_LABEL_PREFIX', 'Modificar');
-define('LAN_LABEL_LABEL_SELECTED', 'Filtro');
-define('LAN_FILTER_LABEL_PREFIX', 'Filtrar por');
-define('LAN_FILTER_LABEL_DISPLAYALL', 'Exibir todos');
-define('LAN_FILTER_LABEL_CLEAR', 'Limpar filtro');
-define('LAN_FILTER_LABEL_TYPED', '(digitado)');
-define('LAN_UI_NOPID_ERROR', 'Não há nenhum conjunto de [b] ID primário [/ b]');
-define('LAN_UI_BATCHDEL_ERROR', 'Exclusão de lote não permitido!');
-define('LAN_UI_404_BODY_ERROR', 'Página solicitada não foi encontrada.');
-define('LAN_UI_404_TITLE_ERROR', 'Página não encontrada');
-define('LAN_UI_404_METHOD_ERROR', 'Ação [x] não foi encontrada!');
-define('LAN_UI_INVALID_TOKEN_ERROR', 'Acesso não autorizado - código de segurança inválido ou em falta.');
-define('LAN_UI_403_BODY_ERROR', 'Acesso para a página solicitada foi negado.');
-define('LAN_UI_403_TITLE_ERROR', 'Acesso negado');
-define('LAN_UI_FORM_METHOD_ERROR', 'ERRO FATAL: O nome do campo [x] não é permitido. Por favor, renomeie a chave [x] para algo mais em seu campos matriz e banco de dados de tabela (se necessário).');
-define('LAN_UNKNOWN_ERROR', 'Erro dessconhecido');
-define('LAN_SQL_ERROR', 'Erro SQL');
-define('LAN_UI_BATCH_UPDATE_SUCCESS', '[x] definido para [y] registro(s).');
-define('LAN_UI_BATCH_REVERSED_SUCCESS', '[x] registros revertidos com sucesso.');
-define('LAN_UI_BATCH_BOOL_SUCCESS', '[x] registros atualizados com êxito.');
-define('LAN_UI_BATCH_DEATTACH_SUCCESS', '[x] removido do registro (s) [y].');
-define('LAN_UI_BATCH_ROWS_NO_LONGER_LISTED', '[x] registro(s) seleccionado(s) já não se encontra(m) nesta lista, pelo que não foram efectuadas alterações.');
-define('LAN_UI_EDIT_LABEL', 'Atualizar Registro #[x]');
-define('LAN_UI_CREATE_LABEL', 'Criar novo registro');
-define('LAN_UI_PREF_LABEL', 'Configurações');
-define('LAN_UI_DELETE_LABEL', 'Confirme a exclusão');
-define('LAN_UI_DELETE_WARNING', 'Você está prestes a excluir [x] registros. Por favor, confirme para continuar.');
-define('LAN_UI_BATCH_CREATELINK', 'Criar Hiperligação');
-define('LAN_UI_CHANGE_REFUSED_NO_ARCHIVE', 'O registro [x] foi mantido tal como estava: não foi possível registrar os seus valores anteriores no Histórico de Administração.');
-define('LAN_UI_HISTORY_UTF8_SUBSTITUTED', 'O registro [x] contém bytes que não são texto válido. A cópia no Histórico de Administração substituiu-os, pelo que restaurar este registro não reporia os bytes originais.');
-define('LAN_UI_DELETED', '[x] registro(s) apagados com sucesso!');
-define('LAN_UI_DELETED_FAILED', '[x] registro(s) não encontrados e não apagados!');
-define('LAN_UI_DELETE_REFUSED_NO_ARCHIVE', 'O registro [x] não foi eliminado: não foi possível registrar a eliminação no Histórico de Administração.
-');
-define('LAN_UI_FILE_DELETED', '[x] ficheiro apagado com sucesso!');
-define('LAN_UI_FILE_DELETED_FAILED', 'Incapaz de apagar [x]! Remova o ficheiro manualmente.');
-define('LAN_UI_BATCH_EXPORT', 'Exportar');
-define('LAN_UI_USING_DATABASE_TABLE', 'Tabela de banco de dados usando o [x]');
-define('LAN_UI_TOTAL_RECORDS', 'Total de registros: [x]');
-define('LAN_UI_FILTER_PAST_HOUR', 'Última hora');
-define('LAN_UI_FILTER_PAST_24_HOURS', 'Últimas 24 horas');
-define('LAN_UI_FILTER_PAST_WEEK', 'Última semana');
-define('LAN_UI_FILTER_PAST_MONTH', 'Último mês');
-define('LAN_UI_FILTER_PAST_XMONTHS', 'Últimos [x] meses');
-define('LAN_UI_FILTER_PAST_YEAR', 'Último ano');
-define('LAN_USER_MANAGEALL', 'Gerir as configurações de todos os utilizadores, classes e campos estendido');
-define('LAN_USER_LIST', 'Lista de utilizadores');
-define('LAN_USER_QUICKADD', 'Adição rápida de utilizador');
-define('LAN_USER_NOT_FOUND', 'Utilizador não encontrado');
-define('LAN_USER_PRUNE', 'Utilizadores purgados');
-define('LAN_USER_OPTIONS', 'Opções do utilizador');
-define('LAN_USER_RANKS', 'Estatuto do utilizador');
-define('LAN_CONTROL_PANEL', 'Painel de controle de [x]');
-define('LAN_CUSTOM_URL', 'URL personalizado');
-define('LAN_CUSTOM_URL_DISABLED', 'Desactive ou digite o URL personalizado');
-define('LAN_GENERAL', 'Geral');
-define('LAN_GEN_PW', 'Gerar uma palavra chave');
-define('LAN_DISPL_PW', 'Exibir a palavra chave');
-define('LAN_WILL_OVERWRITE_SEF', 'Isto vai sobreescrever a URL SEF actual');
-define('LAN_CAPTION', 'Rubrica');
-define('LAN_LIMIT', 'Limite');
-define('LAN_BASIC', 'Basico');
-define('LAN_EXTENDED', 'Extendido');
-define('LAN_ADVANCED', 'Avançado');
-define('LAN_DISPLAY', 'Mostra');
-define('LAN_FOLDER', 'Pasta');
-define('LAN_PERSONALIZE_ICONS', 'Personalizar icones');
-define('LAN_PERSONALIZE_MENUS', 'Personalizar menus');
-define('LAN_LATEST_COMMENTS', 'Últimos comentários');
-define('LAN_COMMENTS_ALLOWED', 'Comentários permitidos');
-define('LAN_PERSONALIZE', 'Personalizar');
-define('LAN_SETTINGS_NOT_SAVED_NO_CHANGES_MADE', 'As configurações não foram salvas porque nenhuma alteração foi feita.');
-define('LAN_DASHBOARD_LAYOUT', 'Disposição do painel');
-define('LAN_UNAVAILABLE', 'Indisponível');
-define('LAN_UNINSTALL', 'Desinstalar');
-define('LAN_NO_LABEL_PROVIDED', 'Nenhuma etiqueta fornecida');
-define('LAN_NOT_FOUND', 'Não encontrado!');
-define('LAN_FIELD', 'Campo');
-define('LAN_MAINTENANCE', 'Manutenção');
-define('LAN_RETURN_TO_FRONT_PANEL', 'Retornar ao painel frontal');
-define('LAN_CHANGE_LANGUAGE', 'Mudar linguagem');
-define('LAN_NEWER_VERSION_OF_X', 'Uma versão mais recente do [x] [y] está disponível para descarregar.');
-define('LAN_ITEM', 'Item');
-define('LAN_LOCK', 'Trancado');
-define('LAN_SYSTEM_USER', 'Utilizador de sistema');
-define('LAN_ENGINE', 'Motor');
-define('LAN_SOURCE', 'Fonte');
-define('LAN_UPGRADING', 'Actualizar?');
-define('LAN_DONT_SHOW_AGAIN', 'Não exibir de novo');
-define('LAN_ERROR_CONNECTION', 'Incapaz de conectar para atualizações. Verifique o firewall e / ou a conexão com a Internet.');
-define('LAN_UI_X_CANT_EQUAL_Y', '[x] não pode ser o mesmo que [y]');
-define('LAN_UI_VIEW_GRID_LABEL', 'Vista de grelha');
-define('LAN_UI_VIEW_LIST_LABEL', 'Vista de listagem');
-define('LAN_CHECKING_FOR_UPDATES', 'A verificar actualizações');
-define('LAN_UI_FILTER_NEXT_HOUR', 'Próxima hora');
-define('LAN_UI_FILTER_NEXT_24_HOURS', 'Próximas 24 horas');
-define('LAN_UI_FILTER_NEXT_WEEK', 'Próxima semana');
-define('LAN_UI_FILTER_NEXT_MONTH', 'Próximo mês');
-define('LAN_UI_FILTER_NEXT_XMONTHS', 'Próximos [x] meses');
-define('LAN_UI_FILTER_NEXT_YEAR', 'Próximo ano');
-define('LAN_UI_FILTER_IS_EMPTY', 'Está vazio');
-define('LAN_RECALCULATE_COMMENT_COUNT', 'Recalcular contagem de comentários');
-define('LAN_SUCC_RECALCULATE_COMMENT_COUNT', 'Recálculo de contagem de comentários bem sucedido!');
-define('LAN_NO_RESULTS_FOUND', 'Nenhum resultado encontrado.');
-define('LAN_UI_DROPZONE_DROP_FILES', 'Deixe cair aqui os ficheiros para enviar');
-define('LAN_DOWNLOAD_COMPLETE', 'Descarga completa!');
-define('LAN_UI_FILTER_SEARCH_IN_FIELD', 'Procurar no campo');
-define('LAN_ROBOTS', 'Robos');
-define('LAN_ROBOTS_NOINDEX', 'Impedir que os motores de busca indexem este item.');
-define('LAN_ROBOTS_NOFOLLOW', 'Impedir que os motores de busca sigam os links neste item.');
-define('LAN_ROBOTS_NOARCHIVE', 'Impedir que cópias em cache deste item apareçam nos resultados da pesquisa.');
-define('LAN_ROBOTS_NOIMAGE', 'Impedir que os motores de busca indexem imagens deste item.');
-define('LAN_NAVIGATION', 'Navegação');
-define('LAN_NAVIGATION_LINKS', 'Links de navegação');
-define('LAN_PAGINATION', 'Paginação');
-define('LAN_X_CHARS_REMAINING', '[x] caracteres restantes');
-define('LAN_UI_BATCH_NOW', 'Data/hora atual');
-define('LAN_RELATIONSHIP', 'Relacionado a');
-define('LAN_RELATIONSHIP_HELP', 'Atributo \'rel\' opcional. Separado por vírgulas.');
-define('LAN_NO_SCRIPT_ACCESS', 'Você não tem permissão para usar tags [script].');
-define('LAN_NO_SCRIPT_ACCESS_ASK', 'Se você acredita que isto é um erro, por favor perguntar ao administrador para garantir o acesso a scripts via [b]Preferências > Filtros de Conteúdo[/b]');
-define('LAN_UI_FILTER_TODAY', 'Hoje');
-define('LAN_UI_FILTER_THIS_WEEK', 'Esta semana');
-define('LAN_UI_FILTER_THIS_MONTH', 'Este mês');
-define('LAN_UI_FILTER_THIS_YEAR', 'Este ano');
-define('LAN_SEARCH_ENGINES_X_LIMIT', 'Lido pelos motores de busca. Máximo de [x] caracteres.');
-define('LAN_META_TITLE', 'Título meta');
-define('LAN_META_DESCRIPTION', 'Descrição meta');
-define('LAN_SYSTEM_NOTIFICATIONS_X', '[x] Notificações do sistema');
-define('LAN_PHP_OUTDATED', 'O seu site está a executar uma [versão desatualizada do PHP], o que pode representar um risco à segurança. Se os seus plug-ins permitirem, recomendamos atualizar para [x] para garantir que o seu site esteja seguro e atualizado.');
-define('LAN_DATABASE_UPDATE', 'Uma atualização está disponível para o banco de dados. Recomendamos [executar esta atualização] o mais rápido possível para garantir que o banco de dados esteja seguro e atualizado.');
-define('LAN_HISTORY', 'Histórico');
-define('LAN_EMULATION_MODE', 'Modo de Emulação de Permissões');
-define('LAN_EMULATION_EMULATING', 'A emular:');
-define('LAN_EMULATION_USERCLASSES', 'Classes de Utilizador:');
-define('LAN_EMULATION_ADMINPERMS', 'Permissões de Administração:');
-define('LAN_EMULATION_TEMPORARY', 'A emulação de permissões é temporária. A sua identidade mantém-se inalterada e a emulação termina quando terminar sessão.');
-define('LAN_EMULATION_STOP', 'Parar Emulação');
-define('ADLAN_REFUSED_TOKEN_MISSING', 'Esse pedido não foi executado porque não continha um código de segurança. Utilize os próprios controlos do painel, em vez de usar um marcador ou uma ligação noutro site.');
-define('ADLAN_SITEURL_NO_HOST', 'O URL do seu site não inclui um endereço web. Por favor, defina-o com o endereço completo que os visitantes utilizam, incluindo http:// ou https://, em Administração -> Preferências -> Informação do Site. Enquanto não estiver definido, as ligações criadas onde não exista um pedido recebido do qual copiar o endereço, tais como as incluídas em e-mails enviados por uma tarefa agendada, são escritas como caminhos relativos e não funcionarão fora do site.');
-define('ADLAN_SITE_FOLDER_NOTICE', 'Foram guardados ficheiros na pasta do site errada, [x], enquanto este site executava uma versão afectada do e107. Integre-os na pasta deste site na página [y].');
-define('ADLAN_SITE_FOLDER_NOTICE_LINK', 'Multi-Site');
-define('ADLAN_PRIVACY_TIER_DARK_NO_CONTACT', 'O nível de privacidade deste site é Escuro, pelo que o e107 não contacta o e107.org nem os sites de transferência do projecto e107. O nível é definido em Administração -> Definições -> Privacidade.');
-define('ADLAN_PRIVACY_PAGE', 'Privacidade');
-define('ADLAN_PRIVACY_PAGE_DESCRIPTION', 'Definir quando o e107 pode contactar o projecto e107');
+Abaixo está a lista de arquivos que pode ser potencialmente maliciosos:",
+    'LAN_CREATE' => "Criar",
+    'LAN_MANAGE' => "Gerir",
+    'LAN_UPDATE' => "Atualização",
+    'LAN_UPDATES' => "Actualizações",
+    'LAN_INSTALLED' => "Instalado",
+    'LAN_LAST_UPDATED' => "Ultima actualização",
+    'LAN_UPDATE_AVAILABLE' => "Actualização disponível",
+    'LAN_ADD' => "Adicionar",
+    'LAN_REMOVE' => "Remover",
+    'LAN_ADD_MORE' => "Adicionar mais",
+    'LAN_MULTIPLE_CHOICE' => "Escolha múltipla",
+    'LAN_SAVE' => "Salvar",
+    'LAN_SAVED' => "Salvou",
+    'LAN_SETSAVED' => "Suas configurações foram salvas",
+    'LAN_NOCHANGE_NOTSAVED' => "Nada mudou - não salvo",
+    'LAN_CONFIRMDEL' => "Por favor, confirme que você deseja excluir",
+    'LAN_ERRORS' => "Erros",
+    'LAN_MESSAGES' => "Mensagens",
+    'LAN_DATA' => "Data",
+    'LAN_OPTIONS' => "Opções",
+    'LAN_BASIC_OPTIONS' => "Opções básicas",
+    'LAN_PREFS' => "Preferências",
+    'LAN_DELETED' => "Excluído com êxito",
+    'LAN_UPDATED' => "Actualizado com sucesso",
+    'LAN_CREATED' => "Criado com êxito",
+    'LAN_CREATED_FAILED' => "Criação sem sucesso",
+    'LAN_DELETED_FAILED' => "Exclusão sem sucesso",
+    'LAN_UPDATED_FAILED' => "Actualização sem sucesso",
+    'LAN_NO_CHANGE' => "Nada actualizado pois não foram feitas alterações.",
+    'LAN_TRY_AGAIN' => "Por favor, tente novamente.",
+    'LAN_NEVER' => "Nunca",
+    'LAN_PRUNE' => "Purgar",
+    'LAN_RESET' => "Reiniciar",
+    'LAN_CLEAR' => "Limpo",
+    'LAN_ADD_ALL' => "Adicionar todos",
+    'LAN_CLEAR_ALL' => "Limpar todos",
+    'LAN_CLICK_HERE' => "CLIQUE AQUI",
+    'LAN_UNKNOWN' => "Desconhecido",
+    'LAN_ALL' => "Todos",
+    'LAN_IMPORT' => "Importação",
+    'LAN_NOTWRITABLE' => "não é gravável, você precisa CHMOD 777 no arquivo ou pasta primeiro.",
+    'LAN_NOTREADABLE' => "Ilegivel",
+    'LAN_MISSING' => "Perdido",
+    'LAN_UNUSED' => "Não usado",
+    'LAN_SESSION' => "Sessão",
+    'LAN_TOOLTIP' => "Dica de contexto",
+    'LAN_TIME' => "Tempo",
+    'LAN_EMPTY' => "Não existem ainda entradas no banco de dados",
+    'LAN_EXISTING' => "Entradas existentes",
+    'LAN_DEFAULT_TABLE_DATA' => "A adicionar dados por defeito á tabela:",
+    'LAN_CONFDELETE' => "Confirme a exclusão",
+    'LAN_PLUGIN' => "Plugin",
+    'LAN_PLUGIN_FOLDER' => "Pasta de plugin",
+    'LAN_THEMES' => "Temas",
+    'LAN_THEME' => "Tema",
+    'LAN_CORE' => "Núcleo",
+    'LAN_LATEST_e107_NEWS' => "Ultimas notícias e107",
+    'LAN_WEBSITE_STATUS' => "Estado do sítio web",
+    'LAN_STATS' => "Estatisticas",
+    'LAN_ONLINE' => "Ligado",
+    'LAN_ORDER' => "Ordem",
+    'LAN_ASC' => "ASC",
+    'LAN_DESC' => "DESC",
+    'LAN_SELECT' => "Selecione...",
+    'LAN_ADMIN' => "Admin",
+    'LAN_ROOT' => "Raiz",
+    'LAN_LINE' => "Linha",
+    'LAN_SHORTCODES' => "Shortcodes",
+    'LAN_DISPLAYOPT' => "Editar as opções de exibição",
+    'LAN_TIMESTAMP' => "Hora",
+    'LAN_PAGE' => "PAGE",
+    'LAN_AGENT' => "AGENT",
+    'LAN_LANG' => "Ling.",
+    'LAN_APPROVE' => "Aprove",
+    'LAN_OPTIONAL' => "opcional",
+    'LAN_INACTIVE' => "Inactivo",
+    'LAN_ACTIVATE' => "Activar",
+    'LAN_ACCEPT' => "Aceitar",
+    'LAN_PASSWORD_WARNING' => "É ALTAMENTE recomendado que [altere a codificação da senha] para o padrão do PHP. (Os hashes de senha serão actualizados automaticamente durante a entradda do utilizador.)",
+    'LAN_PENDING' => "Pendente",
+    'LAN_SUBMITTED' => "Enviado",
+    'LAN_POSTED_BY_X' => "Colocado por [x] [y]",
+    'LAN_VIEW_ALL' => "Ver todas",
+    'LAN_BAN' => "Banido",
+    'LAN_PATH' => "Caminho",
+    'LAN_UPLOAD' => "Enviar ficheiro",
+    'LAN_UPLOADS' => "Carregamentos",
+    'LAN_UPLOAD_IMAGES' => "Enviar imagens",
+    'LAN_UPLOAD_FILES' => "Enviar arquivos",
+    'LAN_UPLOAD_ADDFILE' => "Adicione outro arquivo",
+    'LAN_UPLOAD_CONFIRM' => "Quaisquer alterações não salvas para esta página serão perdidas. Continuar?",
+    'LAN_UPLOAD_777' => "Pasta está ausente ou não gravável, você precisa CHMOD 777 na pasta a seguir antes de fazer carregamento:",
+    'LAN_UPLOAD_SERVEROFF' => "Esta opção está desativada porque o envio de arquivos não está activado no seu servidor",
+    'LAN_WIDTH' => "Largura",
+    'LAN_HEIGHT' => "Altura",
+    'LAN_ON' => "Ligado",
+    'LAN_OFF' => "Desligado",
+    'LAN_DISABLE' => "Desactivar",
+    'LAN_DISABLED' => "Desactivado",
+    'LAN_ENABLE' => "Activar",
+    'LAN_ENABLED' => "Activado",
+    'LAN_BOOL_REVERSE' => "Inverter",
+    'LAN_DETAILS' => "Detalhes",
+    'LAN_NOT_AVAILABLE' => "Não disponível",
+    'LAN_AUTO_GENERATED' => "Criado automaticamente",
+    'LAN_AUTOMATION' => "Automação",
+    'LAN_PRESET_CONFIRMSAVE' => "Salvar os valores atuais do formulário como padrão para esta página?",
+    'LAN_CONFIGURE' => "Configurar",
+    'LAN_NOPERMISSION' => "sem permissões",
+    'LAN_NO_ADMIN_PERMISSION' => "Não tem privilégios de administração para [x]",
+    'LAN_CREDITS' => "Créditos",
+    'LAN_NEWVERSION' => "e107 v[x] Disponível",
+    'LAN_CHECKALL' => "Verificar todos os",
+    'LAN_UNCHECKALL' => "Desmarcar tudo",
+    'LAN_DELCHECKED' => "Excluir verificado",
+    'LAN_USERCLASS' => "Classe do utilizador",
+    'LAN_MANAGER' => "Gestor",
+    'LAN_HELP' => "Ajuda",
+    'LAN_CUSTOM' => "Configuração personalizada",
+    'LAN_MENULAYOUT' => "Configuração do menu",
+    'LAN_MEDIAMANAGER' => "Gestor de media",
+    'LAN_MOREINFO' => "Obter mais informações...",
+    'LAN_COMMENTMAN' => "Gestor de comentários",
+    'LAN_FILTER' => "Filtro",
+    'LAN_STATUS' => "Estatuto",
+    'LAN_URL' => "URL",
+    'LAN_OWNER' => "Proprietário",
+    'LAN_PURCHASE' => "Compra",
+    'LAN_DOWNLOADING' => "A descarregar",
+    'LAN_ID' => "ID",
+    'LAN_TEST' => "Teste",
+    'LAN_VISIBILITY' => "Visibilidade",
+    'LAN_VISIBLE_TO' => "Visivel para",
+    'LAN_PARENT' => "Parente",
+    'LAN_ICON' => "Ícone de",
+    'LAN_LOADING' => "Carregar...",
+    'LAN_RUN' => "Executar",
+    'LAN_SEFURL' => "URL SEF",
+    'LAN_COPY' => "Cópia",
+    'LAN_KEYWORDS' => "Palavras-chave",
+    'LAN_TEMPLATE' => "Modelo",
+    'LAN_TEMPLATES' => "Modelos",
+    'LAN_DEMO_FORBIDDEN' => "Mudanças nesta página não são permitidas em modo demo.",
+    'LAN_COPYRIGHT' => "Direitos autorais",
+    'LAN_MANAGEPERMS' => "Gerir permissões",
+    'LAN_PING' => "Ping",
+    'LAN_START' => "Começando",
+    'LAN_END' => "Final",
+    'LAN_PREVIEW' => "Visualizar",
+    'LAN_CREATE_CATEGORY' => "Criar categoria",
+    'LAN_CREATE_ITEM' => "Criar Item",
+    'LAN_SECURITYL_0' => "Procurando por problemas (nenhum)",
+    'LAN_SECURITYL_5' => "Equilibrado",
+    'LAN_SECURITYL_7' => "Alta",
+    'LAN_SECURITYL_9' => "Paranóico",
+    'LAN_SECURITYL_10' => "Louco",
+    'LAN_BATCH_LABEL_SELECTED' => "Com o seleccionado...",
+    'LAN_BATCH_LABEL_PREFIX' => "Modificar",
+    'LAN_LABEL_LABEL_SELECTED' => "Filtro",
+    'LAN_FILTER_LABEL_PREFIX' => "Filtrar por",
+    'LAN_FILTER_LABEL_DISPLAYALL' => "Exibir todos",
+    'LAN_FILTER_LABEL_CLEAR' => "Limpar filtro",
+    'LAN_FILTER_LABEL_TYPED' => "(digitado)",
+    'LAN_UI_NOPID_ERROR' => "Não há nenhum conjunto de [b] ID primário [/ b]",
+    'LAN_UI_BATCHDEL_ERROR' => "Exclusão de lote não permitido!",
+    'LAN_UI_404_BODY_ERROR' => "Página solicitada não foi encontrada.",
+    'LAN_UI_404_TITLE_ERROR' => "Página não encontrada",
+    'LAN_UI_404_METHOD_ERROR' => "Ação [x] não foi encontrada!",
+    'LAN_UI_INVALID_TOKEN_ERROR' => "Acesso não autorizado - código de segurança inválido ou em falta.",
+    'LAN_UI_403_BODY_ERROR' => "Acesso para a página solicitada foi negado.",
+    'LAN_UI_403_TITLE_ERROR' => "Acesso negado",
+    'LAN_UI_FORM_METHOD_ERROR' => "ERRO FATAL: O nome do campo [x] não é permitido. Por favor, renomeie a chave [x] para algo mais em seu campos matriz e banco de dados de tabela (se necessário).",
+    'LAN_UNKNOWN_ERROR' => "Erro dessconhecido",
+    'LAN_SQL_ERROR' => "Erro SQL",
+    'LAN_UI_BATCH_UPDATE_SUCCESS' => "[x] definido para [y] registro(s).",
+    'LAN_UI_BATCH_REVERSED_SUCCESS' => "[x] registros revertidos com sucesso.",
+    'LAN_UI_BATCH_BOOL_SUCCESS' => "[x] registros atualizados com êxito.",
+    'LAN_UI_BATCH_DEATTACH_SUCCESS' => "[x] removido do registro (s) [y].",
+    'LAN_UI_BATCH_ROWS_NO_LONGER_LISTED' => "[x] registro(s) seleccionado(s) já não se encontra(m) nesta lista, pelo que não foram efectuadas alterações.",
+    'LAN_UI_EDIT_LABEL' => "Atualizar Registro #[x]",
+    'LAN_UI_CREATE_LABEL' => "Criar novo registro",
+    'LAN_UI_PREF_LABEL' => "Configurações",
+    'LAN_UI_DELETE_LABEL' => "Confirme a exclusão",
+    'LAN_UI_DELETE_WARNING' => "Você está prestes a excluir [x] registros. Por favor, confirme para continuar.",
+    'LAN_UI_BATCH_CREATELINK' => "Criar Hiperligação",
+    'LAN_UI_CHANGE_REFUSED_NO_ARCHIVE' => "O registro [x] foi mantido tal como estava: não foi possível registrar os seus valores anteriores no Histórico de Administração.",
+    'LAN_UI_HISTORY_UTF8_SUBSTITUTED' => "O registro [x] contém bytes que não são texto válido. A cópia no Histórico de Administração substituiu-os, pelo que restaurar este registro não reporia os bytes originais.",
+    'LAN_UI_DELETED' => "[x] registro(s) apagados com sucesso!",
+    'LAN_UI_DELETED_FAILED' => "[x] registro(s) não encontrados e não apagados!",
+    'LAN_UI_DELETE_REFUSED_NO_ARCHIVE' => "O registro [x] não foi eliminado: não foi possível registrar a eliminação no Histórico de Administração.
+",
+    'LAN_UI_FILE_DELETED' => "[x] ficheiro apagado com sucesso!",
+    'LAN_UI_FILE_DELETED_FAILED' => "Incapaz de apagar [x]! Remova o ficheiro manualmente.",
+    'LAN_UI_BATCH_EXPORT' => "Exportar",
+    'LAN_UI_USING_DATABASE_TABLE' => "Tabela de banco de dados usando o [x]",
+    'LAN_UI_TOTAL_RECORDS' => "Total de registros: [x]",
+    'LAN_UI_FILTER_PAST_HOUR' => "Última hora",
+    'LAN_UI_FILTER_PAST_24_HOURS' => "Últimas 24 horas",
+    'LAN_UI_FILTER_PAST_WEEK' => "Última semana",
+    'LAN_UI_FILTER_PAST_MONTH' => "Último mês",
+    'LAN_UI_FILTER_PAST_XMONTHS' => "Últimos [x] meses",
+    'LAN_UI_FILTER_PAST_YEAR' => "Último ano",
+    'LAN_USER_MANAGEALL' => "Gerir as configurações de todos os utilizadores, classes e campos estendido",
+    'LAN_USER_LIST' => "Lista de utilizadores",
+    'LAN_USER_QUICKADD' => "Adição rápida de utilizador",
+    'LAN_USER_NOT_FOUND' => "Utilizador não encontrado",
+    'LAN_USER_PRUNE' => "Utilizadores purgados",
+    'LAN_USER_OPTIONS' => "Opções do utilizador",
+    'LAN_USER_RANKS' => "Estatuto do utilizador",
+    'LAN_CONTROL_PANEL' => "Painel de controle de [x]",
+    'LAN_CUSTOM_URL' => "URL personalizado",
+    'LAN_CUSTOM_URL_DISABLED' => "Desactive ou digite o URL personalizado",
+    'LAN_GENERAL' => "Geral",
+    'LAN_GEN_PW' => "Gerar uma palavra chave",
+    'LAN_DISPL_PW' => "Exibir a palavra chave",
+    'LAN_WILL_OVERWRITE_SEF' => "Isto vai sobreescrever a URL SEF actual",
+    'LAN_CAPTION' => "Rubrica",
+    'LAN_LIMIT' => "Limite",
+    'LAN_BASIC' => "Basico",
+    'LAN_EXTENDED' => "Extendido",
+    'LAN_ADVANCED' => "Avançado",
+    'LAN_DISPLAY' => "Mostra",
+    'LAN_FOLDER' => "Pasta",
+    'LAN_PERSONALIZE_ICONS' => "Personalizar icones",
+    'LAN_PERSONALIZE_MENUS' => "Personalizar menus",
+    'LAN_LATEST_COMMENTS' => "Últimos comentários",
+    'LAN_COMMENTS_ALLOWED' => "Comentários permitidos",
+    'LAN_PERSONALIZE' => "Personalizar",
+    'LAN_SETTINGS_NOT_SAVED_NO_CHANGES_MADE' => "As configurações não foram salvas porque nenhuma alteração foi feita.",
+    'LAN_DASHBOARD_LAYOUT' => "Disposição do painel",
+    'LAN_UNAVAILABLE' => "Indisponível",
+    'LAN_UNINSTALL' => "Desinstalar",
+    'LAN_NO_LABEL_PROVIDED' => "Nenhuma etiqueta fornecida",
+    'LAN_NOT_FOUND' => "Não encontrado!",
+    'LAN_FIELD' => "Campo",
+    'LAN_MAINTENANCE' => "Manutenção",
+    'LAN_RETURN_TO_FRONT_PANEL' => "Retornar ao painel frontal",
+    'LAN_CHANGE_LANGUAGE' => "Mudar linguagem",
+    'LAN_NEWER_VERSION_OF_X' => "Uma versão mais recente do [x] [y] está disponível para descarregar.",
+    'LAN_ITEM' => "Item",
+    'LAN_LOCK' => "Trancado",
+    'LAN_SYSTEM_USER' => "Utilizador de sistema",
+    'LAN_ENGINE' => "Motor",
+    'LAN_SOURCE' => "Fonte",
+    'LAN_UPGRADING' => "Actualizar?",
+    'LAN_DONT_SHOW_AGAIN' => "Não exibir de novo",
+    'LAN_ERROR_CONNECTION' => "Incapaz de conectar para atualizações. Verifique o firewall e / ou a conexão com a Internet.",
+    'LAN_UI_X_CANT_EQUAL_Y' => "[x] não pode ser o mesmo que [y]",
+    'LAN_UI_VIEW_GRID_LABEL' => "Vista de grelha",
+    'LAN_UI_VIEW_LIST_LABEL' => "Vista de listagem",
+    'LAN_CHECKING_FOR_UPDATES' => "A verificar actualizações",
+    'LAN_UI_FILTER_NEXT_HOUR' => "Próxima hora",
+    'LAN_UI_FILTER_NEXT_24_HOURS' => "Próximas 24 horas",
+    'LAN_UI_FILTER_NEXT_WEEK' => "Próxima semana",
+    'LAN_UI_FILTER_NEXT_MONTH' => "Próximo mês",
+    'LAN_UI_FILTER_NEXT_XMONTHS' => "Próximos [x] meses",
+    'LAN_UI_FILTER_NEXT_YEAR' => "Próximo ano",
+    'LAN_UI_FILTER_IS_EMPTY' => "Está vazio",
+    'LAN_RECALCULATE_COMMENT_COUNT' => "Recalcular contagem de comentários",
+    'LAN_SUCC_RECALCULATE_COMMENT_COUNT' => "Recálculo de contagem de comentários bem sucedido!",
+    'LAN_NO_RESULTS_FOUND' => "Nenhum resultado encontrado.",
+    'LAN_UI_DROPZONE_DROP_FILES' => "Deixe cair aqui os ficheiros para enviar",
+    'LAN_DOWNLOAD_COMPLETE' => "Descarga completa!",
+    'LAN_UI_FILTER_SEARCH_IN_FIELD' => "Procurar no campo",
+    'LAN_ROBOTS' => "Robos",
+    'LAN_ROBOTS_NOINDEX' => "Impedir que os motores de busca indexem este item.",
+    'LAN_ROBOTS_NOFOLLOW' => "Impedir que os motores de busca sigam os links neste item.",
+    'LAN_ROBOTS_NOARCHIVE' => "Impedir que cópias em cache deste item apareçam nos resultados da pesquisa.",
+    'LAN_ROBOTS_NOIMAGE' => "Impedir que os motores de busca indexem imagens deste item.",
+    'LAN_NAVIGATION' => "Navegação",
+    'LAN_NAVIGATION_LINKS' => "Links de navegação",
+    'LAN_PAGINATION' => "Paginação",
+    'LAN_X_CHARS_REMAINING' => "[x] caracteres restantes",
+    'LAN_UI_BATCH_NOW' => "Data/hora atual",
+    'LAN_RELATIONSHIP' => "Relacionado a",
+    'LAN_RELATIONSHIP_HELP' => "Atributo 'rel' opcional. Separado por vírgulas.",
+    'LAN_NO_SCRIPT_ACCESS' => "Você não tem permissão para usar tags [script].",
+    'LAN_NO_SCRIPT_ACCESS_ASK' => "Se você acredita que isto é um erro, por favor perguntar ao administrador para garantir o acesso a scripts via [b]Preferências > Filtros de Conteúdo[/b]",
+    'LAN_UI_FILTER_TODAY' => "Hoje",
+    'LAN_UI_FILTER_THIS_WEEK' => "Esta semana",
+    'LAN_UI_FILTER_THIS_MONTH' => "Este mês",
+    'LAN_UI_FILTER_THIS_YEAR' => "Este ano",
+    'LAN_SEARCH_ENGINES_X_LIMIT' => "Lido pelos motores de busca. Máximo de [x] caracteres.",
+    'LAN_META_TITLE' => "Título meta",
+    'LAN_META_DESCRIPTION' => "Descrição meta",
+    'LAN_SYSTEM_NOTIFICATIONS_X' => "[x] Notificações do sistema",
+    'LAN_PHP_OUTDATED' => "O seu site está a executar uma [versão desatualizada do PHP], o que pode representar um risco à segurança. Se os seus plug-ins permitirem, recomendamos atualizar para [x] para garantir que o seu site esteja seguro e atualizado.",
+    'LAN_DATABASE_UPDATE' => "Uma atualização está disponível para o banco de dados. Recomendamos [executar esta atualização] o mais rápido possível para garantir que o banco de dados esteja seguro e atualizado.",
+    'LAN_HISTORY' => "Histórico",
+    'LAN_EMULATION_MODE' => "Modo de Emulação de Permissões",
+    'LAN_EMULATION_EMULATING' => "A emular:",
+    'LAN_EMULATION_USERCLASSES' => "Classes de Utilizador:",
+    'LAN_EMULATION_ADMINPERMS' => "Permissões de Administração:",
+    'LAN_EMULATION_TEMPORARY' => "A emulação de permissões é temporária. A sua identidade mantém-se inalterada e a emulação termina quando terminar sessão.",
+    'LAN_EMULATION_STOP' => "Parar Emulação",
+    'ADLAN_REFUSED_TOKEN_MISSING' => "Esse pedido não foi executado porque não continha um código de segurança. Utilize os próprios controlos do painel, em vez de usar um marcador ou uma ligação noutro site.",
+    'ADLAN_SITEURL_NO_HOST' => "O URL do seu site não inclui um endereço web. Por favor, defina-o com o endereço completo que os visitantes utilizam, incluindo http:// ou https://, em Administração -> Preferências -> Informação do Site. Enquanto não estiver definido, as ligações criadas onde não exista um pedido recebido do qual copiar o endereço, tais como as incluídas em e-mails enviados por uma tarefa agendada, são escritas como caminhos relativos e não funcionarão fora do site.",
+    'ADLAN_SITE_FOLDER_NOTICE' => "Foram guardados ficheiros na pasta do site errada, [x], enquanto este site executava uma versão afectada do e107. Integre-os na pasta deste site na página [y].",
+    'ADLAN_SITE_FOLDER_NOTICE_LINK' => "Multi-Site",
+    'ADLAN_PRIVACY_TIER_DARK_NO_CONTACT' => "O nível de privacidade deste site é Escuro, pelo que o e107 não contacta o e107.org nem os sites de transferência do projecto e107. O nível é definido em Administração -> Definições -> Privacidade.",
+    'ADLAN_PRIVACY_PAGE' => "Privacidade",
+    'ADLAN_PRIVACY_PAGE_DESCRIPTION' => "Definir quando o e107 pode contactar o projecto e107",
+];
