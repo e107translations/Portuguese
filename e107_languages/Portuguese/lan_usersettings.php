@@ -1,66 +1,59 @@
 <?php
-/*
-+---------------------------------------------------------------+
-|        e107 website content management system Portuguese Language File
-|        Released under the terms and conditions of the
-|        GNU General Public License (http://gnu.org).
-|        Last Modified: 2026/12/20 20:06:45
-|
-+---------------------------------------------------------------+
-*/
 
-define('PAGE_NAME', 'Configurações de utilizador');
-define('MAX_AVWIDTH', 'O tamanho máximo de avatar (LxA) é');
-define('MAX_AVHEIGHT', 'x');
-define('LAN_USET_1', 'Seu avatar é muito largo');
-define('LAN_USET_2', 'Largura máxima permitida é');
-define('LAN_USET_3', 'Seu avatar é muito alto');
-define('LAN_USET_4', 'Altura máxima admissível é');
-define('LAN_USET_7', 'Diversos');
-define('LAN_USET_8', 'Assinatura do utilizador');
-define('LAN_USET_9', 'Alguns dos campos obrigatórios (marcados com um *) estão faltando de suas configurações.');
-define('LAN_USET_10', 'Por favor, atualize as configurações agora, para poder prosseguir.');
-define('LAN_USET_11', 'Esse nome de utilizador não pode ser aceite como válida, por favor, escolha um nome de utilizador diferente');
-define('LAN_USET_12', 'Esse nome de exibição é muito curto. Por favor escolha outro');
-define('LAN_USET_13', 'Caracteres inválidos no nome de utilizador. Por favor escolha outro');
-define('LAN_USET_14', 'Nome de entrar há muito tempo. Por favor escolha outro');
-define('LAN_USET_15', 'Nome de exibição há muito tempo. Por favor escolha outro');
-define('LAN_USET_16', 'Caixa de seleção Excluir foto existente sem carregar outro');
-define('LAN_USET_17', 'Nome de exibição já usado. Por favor escolha outro');
-define('LAN_USET_18', 'Dados do utilizador alterados pel admin: [x], nome de utilizador:[y]');
-define('LAN_USET_20', 'Você também deve alterar a senha do utilizador, se você estiver a alterar o seu nome de utilizador ou endereço electrónico');
-define('LAN_USET_21', 'Por favor, valide as alterações, re-inserindo sua senha:');
-define('LAN_USET_CONFIRM_PASSWORD_CHANGE', 'Por favor, confirme as alterações introduzindo a sua palavra-passe actual:');
-define('LAN_USET_CHANGE_NOT_COMPLETED', 'As suas alterações não foram concluídas. Por favor, tente novamente.');
-define('LAN_USET_23', 'Deixe em branco para manter a senha existente');
-define('LAN_USET_24', 'Nova senha:');
-define('LAN_USET_25', 'Re-digite a nova senha:');
-define('LAN_USET_26', 'Fazer o envio do seu avatar');
-define('LAN_USET_27', 'Enviar a sua foto');
-define('LAN_USET_28', 'Isso será mostrado na sua página de perfil');
-define('LAN_USET_30', 'o que é isto?');
-define('LAN_USET_31', 'Informações de registo');
-define('LAN_USET_32', 'Por favor, note: qualquer imagem enviada para este que é considerado inapropriado pelos administradores do servidor será excluída imediatamente.');
-define('LAN_USET_33', 'Escolha o local onde tem armazenado o avatar');
-define('LAN_USET_34', 'Usar avatar remoto');
-define('LAN_USET_35', 'Por favor, digite o endereço completo para a imagem');
-define('LAN_USET_36', 'Clique no botão para ver os avatares armazenados neste site');
-define('LAN_USET_37', 'Salvar configurações');
-define('LAN_USET_38', 'Escolha o avatar');
-define('LAN_USET_39', 'Actualizar configurações de utilizador');
-define('LAN_USET_40', 'As duas senhas não combinam');
-define('LAN_USET_41', 'Configurações actualizadas e salvos em um banco de dados.');
-define('LAN_USET_42', 'Incompatibilidade na chave de validação');
-define('LAN_USET_43', 'Erro ao actualizar dados do utilizador');
-define('LAN_USET_5', 'Inscrever-se');
-define('LAN_USET_6', 'Subscreva a nossa lista(s) de endereço electrónico(s) e/ou secções deste site.');
-define('LAN_USET_50', 'Apagar conta');
-define('LAN_USET_51', 'Tem a certeza? Esta acção não pode ser revertida! Uma vez completada, a sua conta e dados pessoais que tenha inserido neste site serão permanentemente perdidas e não conseguirá entrar no site.');
-define('LAN_USET_52', 'Um endereço electrónico de confirmação foi enviado para [x]. Por favor clique no hiperligação do endereço electrónico para apagar a sua conta permanentemente.');
-define('LAN_USET_53', 'Confirmação de exclusão de conta');
-define('LAN_USET_54', 'Endereço electrónico de confirmação enviado');
-define('LAN_USET_55', 'Por favor clique no seguinte hiperligação para completar a exclusão da conta');
-define('LAN_USET_56', 'A sua conta foi apagada com sucesso.');
-define('LAN_USET_DELETE_LINK_INVALID', 'A sua conta não foi eliminada porque essa ligação de confirmação já não é válida. Solicite novamente a remoção abaixo para receber uma nova.');
-define('LAN_USET_DELETE_EMAIL_UNSENT', 'A sua conta não foi eliminada porque não foi possível enviar o e-mail de confirmação. Tente novamente mais tarde ou contacte o administrador do site.');
-define('LAN_USET_DELETE_DISABLED', 'A sua conta não foi eliminada porque os membros não podem eliminar as suas próprias contas neste site.');
+return [
+    'PAGE_NAME' => "Configurações de utilizador",
+    'MAX_AVWIDTH' => "O tamanho máximo de avatar (LxA) é",
+    'MAX_AVHEIGHT' => "x",
+    'LAN_USET_1' => "Seu avatar é muito largo",
+    'LAN_USET_2' => "Largura máxima permitida é",
+    'LAN_USET_3' => "Seu avatar é muito alto",
+    'LAN_USET_4' => "Altura máxima admissível é",
+    'LAN_USET_7' => "Diversos",
+    'LAN_USET_8' => "Assinatura do utilizador",
+    'LAN_USET_9' => "Alguns dos campos obrigatórios (marcados com um *) estão faltando de suas configurações.",
+    'LAN_USET_10' => "Por favor, atualize as configurações agora, para poder prosseguir.",
+    'LAN_USET_11' => "Esse nome de utilizador não pode ser aceite como válida, por favor, escolha um nome de utilizador diferente",
+    'LAN_USET_12' => "Esse nome de exibição é muito curto. Por favor escolha outro",
+    'LAN_USET_13' => "Caracteres inválidos no nome de utilizador. Por favor escolha outro",
+    'LAN_USET_14' => "Nome de entrar há muito tempo. Por favor escolha outro",
+    'LAN_USET_15' => "Nome de exibição há muito tempo. Por favor escolha outro",
+    'LAN_USET_16' => "Caixa de seleção Excluir foto existente sem carregar outro",
+    'LAN_USET_17' => "Nome de exibição já usado. Por favor escolha outro",
+    'LAN_USET_18' => "Dados do utilizador alterados pel admin: [x], nome de utilizador:[y]",
+    'LAN_USET_20' => "Você também deve alterar a senha do utilizador, se você estiver a alterar o seu nome de utilizador ou endereço electrónico",
+    'LAN_USET_21' => "Por favor, valide as alterações, re-inserindo sua senha:",
+    'LAN_USET_CONFIRM_PASSWORD_CHANGE' => "Por favor, confirme as alterações introduzindo a sua palavra-passe actual:",
+    'LAN_USET_CHANGE_NOT_COMPLETED' => "As suas alterações não foram concluídas. Por favor, tente novamente.",
+    'LAN_USET_23' => "Deixe em branco para manter a senha existente",
+    'LAN_USET_24' => "Nova senha:",
+    'LAN_USET_25' => "Re-digite a nova senha:",
+    'LAN_USET_26' => "Fazer o envio do seu avatar",
+    'LAN_USET_27' => "Enviar a sua foto",
+    'LAN_USET_28' => "Isso será mostrado na sua página de perfil",
+    'LAN_USET_30' => "o que é isto?",
+    'LAN_USET_31' => "Informações de registo",
+    'LAN_USET_32' => "Por favor, note: qualquer imagem enviada para este que é considerado inapropriado pelos administradores do servidor será excluída imediatamente.",
+    'LAN_USET_33' => "Escolha o local onde tem armazenado o avatar",
+    'LAN_USET_34' => "Usar avatar remoto",
+    'LAN_USET_35' => "Por favor, digite o endereço completo para a imagem",
+    'LAN_USET_36' => "Clique no botão para ver os avatares armazenados neste site",
+    'LAN_USET_37' => "Salvar configurações",
+    'LAN_USET_38' => "Escolha o avatar",
+    'LAN_USET_39' => "Actualizar configurações de utilizador",
+    'LAN_USET_40' => "As duas senhas não combinam",
+    'LAN_USET_41' => "Configurações actualizadas e salvos em um banco de dados.",
+    'LAN_USET_42' => "Incompatibilidade na chave de validação",
+    'LAN_USET_43' => "Erro ao actualizar dados do utilizador",
+    'LAN_USET_5' => "Inscrever-se",
+    'LAN_USET_6' => "Subscreva a nossa lista(s) de endereço electrónico(s) e/ou secções deste site.",
+    'LAN_USET_50' => "Apagar conta",
+    'LAN_USET_51' => "Tem a certeza? Esta acção não pode ser revertida! Uma vez completada, a sua conta e dados pessoais que tenha inserido neste site serão permanentemente perdidas e não conseguirá entrar no site.",
+    'LAN_USET_52' => "Um endereço electrónico de confirmação foi enviado para [x]. Por favor clique no hiperligação do endereço electrónico para apagar a sua conta permanentemente.",
+    'LAN_USET_53' => "Confirmação de exclusão de conta",
+    'LAN_USET_54' => "Endereço electrónico de confirmação enviado",
+    'LAN_USET_55' => "Por favor clique no seguinte hiperligação para completar a exclusão da conta",
+    'LAN_USET_56' => "A sua conta foi apagada com sucesso.",
+    'LAN_USET_DELETE_LINK_INVALID' => "A sua conta não foi eliminada porque essa ligação de confirmação já não é válida. Solicite novamente a remoção abaixo para receber uma nova.",
+    'LAN_USET_DELETE_EMAIL_UNSENT' => "A sua conta não foi eliminada porque não foi possível enviar o e-mail de confirmação. Tente novamente mais tarde ou contacte o administrador do site.",
+    'LAN_USET_DELETE_DISABLED' => "A sua conta não foi eliminada porque os membros não podem eliminar as suas próprias contas neste site.",
+];
