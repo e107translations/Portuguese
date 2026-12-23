@@ -1,307 +1,300 @@
 <?php
-/*
-+---------------------------------------------------------------+
-|        e107 website content management system Portuguese Language File
-|        Released under the terms and conditions of the
-|        GNU General Public License (http://gnu.org).
-|        Last Modified: 2026/12/21 12:31:24
-|
-+---------------------------------------------------------------+
-*/
 
-define('PRFLAN_1', 'Informação do site');
-define('PRFLAN_2', 'Nome do site');
-define('PRFLAN_3', 'URL do site');
-define('PRFLAN_4', 'Ícone/botão de Hiperligação de site');
-define('PRFLAN_5', 'Slogan do site');
-define('PRFLAN_6', 'Descrição do site');
-define('PRFLAN_7', 'Administrador do site principal');
-define('PRFLAN_8', 'Endereço electrónico de admin do site principal');
-define('PRFLAN_9', 'Isenção de responsabilidade do site');
-define('PRFLAN_13', 'Exibir informações');
-define('PRFLAN_14', 'Exibir informações do tema?');
-define('PRFLAN_15', 'Tempo de renderização de exibição?');
-define('PRFLAN_16', 'Exibir consultas sql?');
-define('PRFLAN_17', 'Comprimir o local de saída usando gzip');
-define('PRFLAN_19', 'Opções da página de inscrição');
-define('PRFLAN_21', 'Opções de exibição de data');
-define('PRFLAN_22', 'Formato de data abreviada');
-define('PRFLAN_23', 'Formato de data por extenso');
-define('PRFLAN_24', 'Formato de data do fórum');
-define('PRFLAN_25', 'Para obter mais informações sobre data formatos consulte o');
-define('PRFLAN_26', 'Deslocamento de tempo');
-define('PRFLAN_27', 'Exemplo, se você definir isso para + 2, todas as vezes em seu site terá duas horas adicionadas a eles');
-define('PRFLAN_28', 'Registo/Entrar de utilizador');
-define('PRFLAN_29', 'Ativar o sistema de registro de utilizador?');
-define('PRFLAN_30', 'permitir que os utilizadores se registrem como membros no seu site');
-define('PRFLAN_32', 'Permitir que a publicação anônima?');
-define('PRFLAN_33', 'Desligue isto para permitir que apenas os membros registados postar comentários etc.');
-define('PRFLAN_35', 'Habilitar a proteção contra as inundações?');
-define('PRFLAN_36', 'Tempo limite de inundação');
-define('PRFLAN_37', 'Auto Ban');
-define('PRFLAN_38', 'Tempo necessário, em segundos, entre 2 publicações para áreas onde os utilizadores podem postar (chat, fóruns...). se um Publicação do utilizador rápido demais, ele será redirecionado para a página inicial');
-define('PRFLAN_40', 'Filtrar palavrões?');
-define('PRFLAN_41', 'se jurando verificado será substituído com a seqüência abaixo');
-define('PRFLAN_42', 'Substitua a cadeia de caracteres');
-define('PRFLAN_43', 'Filtrar palavras');
-define('PRFLAN_44', 'palavras de censor, separado por uma vírgula');
-define('PRFLAN_45', 'COPPA de uso na página de inscrição?');
-define('PRFLAN_46', 'para obter mais informações sobre Veja COPPA');
-define('PRFLAN_47', 'Segurança & proteção');
-define('PRFLAN_48', 'Método de controle do utilizador');
-define('PRFLAN_49', 'Cookies');
-define('PRFLAN_50', 'Sessões');
-define('PRFLAN_52', 'Salvar as alterações');
-define('PRFLAN_53', 'Preferências de site');
-define('PRFLAN_55', 'Nome do cookie/sessão');
-define('PRFLAN_56', 'Fuso horário');
-define('PRFLAN_58', 'Restringir o site apenas para membros');
-define('PRFLAN_59', 'TIC-TAC restringirá a todas as áreas além da primeira página e a página de inscrição apenas para membros');
-define('PRFLAN_60', 'Habilitar o SSL');
-define('PRFLAN_61', 'Só habilite SSL se você tem certeza que sabe o que está fazendo!');
-define('PRFLAN_76', 'CAPTCHA de exibir na página de inscrição.');
-define('PRFLAN_77', 'Opções de exibição de admin');
-define('PRFLAN_78', 'Deixe em branco para desabilitar');
-define('PRFLAN_81', 'CAPTCHA de exibir na página de entrar.');
-define('PRFLAN_83', 'exemplo de');
-define('PRFLAN_87', 'Comentários/publicação');
-define('PRFLAN_88', 'Ativar comentários aninhados');
-define('PRFLAN_89', 'Ícone de comentário novo display');
-define('PRFLAN_90', 'Permitir que os cartazes editar as suas observações');
-define('CUSTSIG_2', 'Nome verdadeiro:');
-define('CUSTSIG_6', 'Assinatura:');
-define('CUSTSIG_7', 'Avatar:');
-define('CUSTSIG_12', 'Esconder');
-define('CUSTSIG_13', 'Campos');
-define('CUSTSIG_14', 'Exposição');
-define('CUSTSIG_15', 'Necessário');
-define('CUSTSIG_16', 'Comprimento mínimo para senhas');
-define('CUSTSIG_17', 'Assine o conteúdo/mailouts');
-define('CUSTSIG_18', 'Não permitir nomes de utilizadores');
-define('CUSTSIG_19', 'nomes de utilizador que contém o texto a seguir será entradas rejeitadas, separadas por vírgulas');
-define('CUSTSIG_20', 'Título de utilizador personalizado');
-define('CUSTSIG_21', 'Confirmação de endereço electrónico');
-define('CUSTSIG_22', 'Opção para ocultar endereço electrónico');
-define('PRFLAN_91', 'Se alguém está atacando o seu site por várias solicitações para o servidor, seu IP será banido automaticamente! Se possível o melhor feito com servidor config!!!');
-define('PRFLAN_92', 'Garantir a verificação da inscrição..--esconder a senha no endereço electrónico?');
-define('PRFLAN_93', 'página de função strftime em php.net');
-define('PRFLAN_94', 'aqui');
-define('PRFLAN_95', 'Exibir informação de plugins:');
-define('PRFLAN_96', 'Exibirá a informação em todas as páginas do admin para cada plugin que suporta este tipo de recurso');
-define('PRFLAN_97', 'Menu único \'Informação de plugins\':');
-define('PRFLAN_98', 'Se desabilitado, cada plugin irá exibir sua própria informação em um menu individual. Se habilitado tudo informação será exibida em um menu.');
-define('PRFLAN_102', 'Substituir as URLs clicáveis');
-define('PRFLAN_103', 'Se estiver assinalada e \'Tornar clicável\' (acima) também estiver assinalada, os URLs ou endereços de correio electrónico publicados são apresentados como uma hiperligação utilizando o texto das caixas de texto abaixo. Isto evita que URLs ou endereços de correio electrónico muito longos quebrem o esquema.');
-define('PRFLAN_104', 'Texto de substituição de URL');
-define('PRFLAN_105', 'Texto visível de substituição para URLs clicáveis. Imagem pode ser usada usando a tag < img >, com o caminho completo para a imagem');
-define('PRFLAN_106', 'Preferências de núcleo salvas no banco de dados.');
-define('PRFLAN_107', 'Hiperligação de endereço electrónico substituir texto');
-define('PRFLAN_108', 'texto para substituir os links de endereço electrónico com, imagem pode ser usada usando a tag < img >, com o caminho completo para a imagem');
-define('PRFLAN_109', 'Embrulhe palavras longas no texto principal');
-define('PRFLAN_110', 'palavras mais do que o comprimento entrado irão ser empacotadas em uma nova linha');
-define('PRFLAN_111', 'Embrulhe palavras longas em texto do menu');
-define('PRFLAN_113', 'Fora');
-define('PRFLAN_116', 'Classe que pode postar HTML');
-define('PRFLAN_117', 'Isso permitirá aos utilizadores postar grande parte do código HTML em qualquer lugar no site, selecione o userclass para permitir isto.');
-define('PRFLAN_118', 'Use o Geshi para realce de sintaxe');
-define('PRFLAN_119', 'GeSHi é um realçador de sintaxe multi-idioma de código aberto, para mais informações, consulte [hiperligação]');
-define('PRFLAN_120', 'Geshi sintaxe idioma padrão');
-define('PRFLAN_121', 'Se nenhum idioma for especificado em bbtag o código, este idioma será usado para destacar');
-define('PRFLAN_122', 'Habilitar o WYSIWYG textareas');
-define('PRFLAN_123', 'Exibirá um editor what-you-see-is-what-you-get em textareas quando disponível. Aplica-se somente a administradores e utilizadores que têm permissão para postar HTML.');
-define('PRFLAN_124', 'Utilizar aspecto \'clássico\' para seguinte/anterior');
-define('PRFLAN_125', 'Transformando isso mostrará as páginas nextprev como 1 2 3... 21 22 23, em vez do novo visual com o dropdown.');
-define('PRFLAN_126', 'Texto a ser exibido na página de inscrição');
-define('PRFLAN_127', 'Fazer URLs clicáveis');
-define('PRFLAN_128', 'Ligar isto irá converter postados URLs ou endereços de Endereço electrónico para hiperlinks');
-define('PRFLAN_129', 'Não permitir múltiplos logons');
-define('PRFLAN_130', 'Ativar Isto impedirá que mais de uma pessoa entrar com o mesmo nome e senha (entrar detalhes partilha)');
-define('PRFLAN_MULTI_LOGIN_NEEDS_DATABASE_UPDATE', 'Isto não tem qualquer efeito até que a actualização da estrutura da base de dados principal tenha sido executada.');
-define('PRFLAN_133', 'A extensão GD exigido, não encontrado');
-define('PRFLAN_134', 'Redirecionar todas as solicitações de URL do site');
-define('PRFLAN_135', 'por exemplo, se seu URL do site acima é definido como http://foo.com, alguém solicitando http://www.foo.com será redirecionado para http://foo.com');
-define('PRFLAN_136', 'Cadastros máximos permitida no mesmo endereço IP.');
-define('PRFLAN_137', 'Exibir o uso de memória');
-define('PRFLAN_138', 'CAPTCHA de exibir na página de senha esquecida.');
-define('PRFLAN_139', 'Exibir alerta quando a senha de administrador principal não mudou durante pelo menos 30 dias');
-define('PRFLAN_140', 'Texto a ser exibido depois da apresentação do formulário de inscrição.');
-define('PRFLAN_142', 'Inundação só');
-define('PRFLAN_143', 'Falha Entrar apenas');
-define('PRFLAN_144', 'Inundação &amp; Entrar falhou');
-define('PRFLAN_145', 'Links em nova janela');
-define('PRFLAN_146', 'Assinale aqui para fazer com que todos os links abrir em uma nova janela (isto se aplicará no site).');
-define('PRFLAN_147', 'Modo de desenvolvimento');
-define('PRFLAN_148', 'Ative funções de desenvolvimento. Isto é para desenvolvedores somente. Não utilize em locais de produção por motivos de segurança.');
-define('PRFLAN_149', 'Recursos avançados');
-define('PRFLAN_150', 'Selecionar método de autenticação de e107');
-define('PRFLAN_151', 'e107 - nenhum método de autenticação alternativo instalado');
-define('PRFLAN_31', 'Verificação de endereço electrónico');
-define('PRFLAN_152', 'Sem verificação');
-define('PRFLAN_153', 'Aprovação de admin');
-define('PRFLAN_154', 'Novo método de verificação de utilizador');
-define('PRFLAN_155', 'Nome para exibição e o nome de logon podem ser diferentes para');
-define('PRFLAN_156', 'Redefinir todos os nomes de exibição');
-define('PRFLAN_157', 'Todos os nomes de exibição foram redefinidos para o nome de utilizador');
-define('PRFLAN_158', 'Exibir o comprimento máximo do nome (5..100)');
-define('PRFLAN_159', 'Visualizar esta página com');
-define('PRFLAN_160', 'Verificar servidores remotos quando validar endereços de endereço electrónico.');
-define('PRFLAN_161', 'Permitir que os utilizadores poder enviar comentários');
-define('PRFLAN_162', 'Informações de contato do site');
-define('PRFLAN_163', 'por exemplo, nome da empresa, endereço, telefone, etc.');
-define('PRFLAN_164', 'Permitir que os utilizadores de endereço electrónico cópia do endereço electrónico de contato para o próprio');
-define('PRFLAN_165', 'Abertura para permitir que o spam, use com cautela');
-define('PRFLAN_166', 'Mostrar imagens de emoticon no formulário de comentário?');
-define('PRFLAN_167', 'Certifique-se de inserir um endereço electrónico opcional');
-define('PRFLAN_168', 'Site contato pessoa(s)');
-define('PRFLAN_169', 'Se o grupo escolhido contiver mais de uma pessoa, o utilizador deverá selecionar uma pessoa do grupo.');
-define('PRFLAN_172', 'Comprimento máximo do nome do logon (10..100)');
-define('PRFLAN_173', 'Verificar se há atualizações de e107 uma vez / dia');
-define('PRFLAN_174', 'Nome para respostas a e-mails do site');
-define('PRFLAN_175', 'Isto aparecerá no campo \'De\' das mensagens de registo e de outras mensagens de correio electrónico enviadas por este site');
-define('PRFLAN_176', 'Endereço de endereço electrónico para e-mails do site');
-define('PRFLAN_177', 'Endereço especificado para respostas aos e-mails deste site.');
-define('PRFLAN_178', 'Método de transmissão de senha');
-define('PRFLAN_179', '(Somente suporte se usando sessões de utilizador de controle).');
-define('PRFLAN_180', 'Texto sem formatação');
-define('PRFLAN_181', 'CHAP, texto sem formatação fallback');
-define('PRFLAN_182', 'CHAP somente');
-define('PRFLAN_183', 'CHAP requer JS habilitado no navegador do utilizador');
-define('PRFLAN_184', 'Método de logon do utilizador');
-define('PRFLAN_188', 'Senha de codificação');
-define('PRFLAN_189', 'MD5 (Legacy)');
-define('PRFLAN_190', 'Salgados');
-define('PRFLAN_191', '(md5 é geralmente adequado para uma Intranet e muitas vezes para outros sites)');
-define('PRFLAN_192', 'Gerar nomes aleatórios de logon predefinidos de acordo com um padrão');
-define('PRFLAN_193', 'Para permitir que os utilizadores definam seus próprios nomes de entrar, deixe em branco');
-define('PRFLAN_194', 'Alfa # [br]. numérico [br] * [br] alfanumérico chars outros usados como entrou.');
-define('PRFLAN_196', 'Registrar todos os acessos a página');
-define('PRFLAN_197', 'Novo utilizador de entrar automático depois de clicar no hiperligação de inscrição');
-define('PRFLAN_198', 'Se desabilitado, o utilizador tem que logar explicitamente após a inscrição');
-define('PRFLAN_154a', 'Se \'Aprovação do Administrador\' estiver seleccionada, recomenda-se que active a notificação por correio electrónico no registo de utilizadores [aqui].');
-define('PRFLAN_196a', 'Diretório de log:');
-define('PRFLAN_199', 'Mostrar links sub Admin');
-define('PRFLAN_200', 'Se habilitado, o Admin slide no menu de navegação (se suportado pelo tema atual) processará sub ligações quando necessário (por exemplo, notícias - criar item de notícias).');
-define('PRFLAN_201', 'Nome de utilizador e senha');
-define('PRFLAN_202', 'Endereço electrónico e senha');
-define('PRFLAN_203', 'Nome de utilizador/Endereço electrónico e senha');
-define('PRFLAN_204', 'Separado plugins em seu próprio menu.');
-define('PRFLAN_205', 'Se habilitada, será exibido em seu próprio menu de navegação, semelhante ao e107 v 0.7 e antes de plugins.');
-define('PRFLAN_206', 'Membros-somente exceções de URL');
-define('PRFLAN_207', 'Membros-modo somente será desativado para URLs que correspondem a nenhum dos termos nesta lista. Um por linha.');
-define('PRFLAN_208', 'Classe de utilizador, que pode enviar links para itens no site');
-define('PRFLAN_209', 'Outras características');
-define('PRFLAN_210', 'Comentários/publicação');
-define('PRFLAN_211', 'Não consigo endereço electrónico opcional se necessário para validação ou entrar');
-define('PRFLAN_212', 'Valor para [x] muito alto - alterado para [y]');
-define('PRFLAN_213', 'Valor para [x] muito baixo - alterado para [y]');
-define('PRFLAN_214', 'Logo do site');
-define('PRFLAN_215', 'Classe que pode postar &lt;script&gt; e tags semelhantes');
-define('PRFLAN_216', '(Requer HTML postando direitos também)');
-define('PRFLAN_217', 'Filtrar o conteúdo HTML');
-define('PRFLAN_218', 'Se estiver \'desactivada\', coloca os utilizadores em maior risco de ataques XSS publicados por membros da classe acima, ou anteriores à versão 0.7.24');
-define('PRFLAN_219', 'Não permitido caracteres encontrados em nome do Cookie (é permitidos apenas caracteres alfanuméricos). Nome do cookie não salvo.');
-define('PRFLAN_220', 'Filtro de abuso de HTML (experimental)');
-define('PRFLAN_221', 'Bloqueia algumas tags incomparáveis para aqueles permitido postar HTML');
-define('PRFLAN_222', 'CAPTCHA de exibir na página de entrar do admin-área.');
-define('PRFLAN_223', 'Completamente de Automated Public Turing test dizer computadores e humanos Apart');
-define('PRFLAN_224', 'Sistema de registro de utilizador');
-define('PRFLAN_225', 'Usado pelo Facebook e outros. Pelo menos deveria ter uma imagem quadrada de 144px em largura e altura.');
-define('PRFLAN_226', 'Usado por alguns temas como a imagem do cabeçalho em algumas páginas.');
-define('PRFLAN_227', 'Utilizado por alguns temas. Coloque \'SITETAG\' no seu tema para utilizar este valor.');
-define('PRFLAN_228', 'Utilizado por alguns temas. Coloque \'SITEDESCRIPTION\' no seu tema para utilizar este valor.');
-define('PRFLAN_229', 'Utilizado por alguns temas. Coloque \'SITEDISCLAIMER\' no seu tema para utilizar este valor.');
-define('PRFLAN_230', 'Formato do campo data/hora de entrada');
-define('PRFLAN_231', 'Máximos logons com falha antes de proibição:');
-define('PRFLAN_232', 'Logons com falha do mesmo IP serão banidos depois de tantas tentativas.');
-define('PRFLAN_233', 'Moderar os comentários feitos por:');
-define('PRFLAN_234', 'Comentários exigirá a aprovação manual por um administrador antes de ser visível a outros utilizadores');
-define('PRFLAN_235', 'Comentário de classificação:');
-define('PRFLAN_236', 'Mais recente comenta primeiro');
-define('PRFLAN_237', 'Comentários mais recentes última');
-define('PRFLAN_238', 'Carregamento de arquivo');
-define('PRFLAN_239', 'O tamanho máximo de carregamento imposto pelas configurações do php. ini é:');
-define('PRFLAN_240', 'Limites de carregamento filetype');
-define('PRFLAN_241', '* * Por motivos de segurança estes valores só podem ser alterados manualmente no seguinte arquivo:');
-define('PRFLAN_242', 'Frameworks de JavaScript (para fins apenas de teste)');
-define('PRFLAN_243', 'Auto (sob demanda)');
-define('PRFLAN_244', 'Área do administrador');
-define('PRFLAN_245', 'Front-end');
-define('PRFLAN_246', 'Ambos');
-define('PRFLAN_247', 'Desabilitado');
-define('PRFLAN_248', 'Desativar a consolidação de roteiros');
-define('PRFLAN_249', 'Se desativado, scripts serão carregados em um arquivo consolidado');
-define('PRFLAN_250', 'Habilitar compressão de zlib roteiros consolidados:');
-define('PRFLAN_251', 'Usado somente quando a consolidação do roteiro está habilitada');
-define('PRFLAN_252', 'Desative cache de servidor consolidado de scripts:');
-define('PRFLAN_253', 'Desative o cache do navegador de scripts consolidadas:');
-define('PRFLAN_254', 'Endereço electrónico & informação de contato');
-define('PRFLAN_255', 'Carregamento de arquivo');
-define('PRFLAN_256', 'Opções avançadas');
-define('PRFLAN_257', 'Framework de JavaScript');
-define('PRFLAN_258', 'Visibilidade do formulário de contato');
-define('PRFLAN_259', 'Registre-se e faça entrar');
-define('PRFLAN_260', 'Entrar apenas');
-define('PRFLAN_261', 'Opções de campo');
-define('PRFLAN_262', 'Senha no endereço electrónico de confirmação');
-define('PRFLAN_263', 'Deve ser exclusivo para este site');
-define('PRFLAN_264', 'Frontpage é a página de entrar (entrar.php)');
-define('PRFLAN_265', 'A página inicial é a página inicial (membersonly.php)');
-define('PRFLAN_266', 'Quando desconectado, para qual página o utilizador deve ser direcionado?');
-define('PRFLAN_267', 'Método de endereço electrónico');
-define('PRFLAN_268', 'Editor em linha do frontend');
-define('PRFLAN_269', 'Admins com esta classe de utilizador (e as permissões de administrador apropriadas) serão capazes de editar html diretamente através da área de frontend.');
-define('PRFLAN_270', 'Filtro do formulário de contato');
-define('PRFLAN_271', 'Ignore os envios de formulários que contenham essas palavras ou frases. Um por linha.');
-define('PRFLAN_272', 'Tempo da sessão');
-define('PRFLAN_273', 'Vida útil em segundos. 0 = até que o navegador seja fechado.');
-define('PRFLAN_274', 'O formulário de contato estará visível apenas para este grupo de classe de utilizador.');
-define('PRFLAN_275', 'Visualize esta página usando https (SSL) para modificar esta opção');
-define('PRFLAN_276', 'PHP padrão (preferido)');
-define('PRFLAN_277', 'Configurações de GDPR');
-define('PRFLAN_278', 'URL para a Política de Privacidade');
-define('PRFLAN_279', 'Verifique se o url existe! É melhor usar um url absoluto. Esta configuração será usada em todos os lugares que exigem consentimento do utilizador (por exemplo, inscrição, formulário / menu de contato etc.).');
-define('PRFLAN_280', 'URL para os termos e condições do site');
-define('PRFLAN_281', 'As 2 ligações acima são utilizadas em várias páginas deste site (por exemplo, no registo e no formulário/menu de contacto).\\nPor favor, crie 2 páginas (caso ainda não o tenha feito) que contenham a sua \'Política de Privacidade\' e os \'Termos e Condições\' do site.\\nExistem vários sites que podem gerar esses textos por si.\\nCopie os URLs dessas páginas para os campos acima (por exemplo, /page/privacy-policy ou /page/terms-and-conditions).\\nCertifique-se apenas de que as páginas e os URLs existem e estão a funcionar!');
-define('PRFLAN_282', 'Método de salvar sessão');
-define('PRFLAN_SESSION_SAVE_METHOD_DATABASE', 'Base de dados');
-define('PRFLAN_SESSION_SAVE_METHOD_HELP', 'Onde as sessões dos visitantes são guardadas. Com ficheiros, as páginas de um visitante carregam uma após a outra; sem bloqueio, carregam em simultâneo e a página que terminar em último lugar guarda a sessão.');
-define('PRFLAN_SESSION_SAVE_METHOD_FILES', 'Ficheiros');
-define('PRFLAN_SESSION_SAVE_METHOD_NONBLOCKING', 'Ficheiros, sem bloqueio');
-define('PRFLAN_SESSION_SAVE_METHOD_NONBLOCKING_UNREACHABLE', 'A directiva open_basedir do PHP impede o e107 de aceder ao directório de sessões, pelo que as sessões são guardadas em ficheiros com bloqueio.');
-define('PRFLAN_283', 'Exibir rótulos da barra de navegação');
-define('PRFLAN_284', 'Recolher a barra lateral de navegação por padrão');
-define('PRFLAN_285', 'Dicas de ajuda do campo de exibição');
-define('PRFLAN_286', 'Filtros de conteúdo');
-define('PRFLAN_287', 'Apresentar botão de depuração na barra de navegação da área de administração');
-define('PRFLAN_288', 'Anfitriões Fidedignos');
-define('PRFLAN_289', 'Nomes de anfitrião adicionais que o site aceitará no cabeçalho Host, um por linha. O anfitrião extraído do URL do Site é sempre fidedigno; as entradas aqui são adicionadas a essa lista. Cole um URL completo e o valor guardado será normalizado apenas para o anfitrião.');
-define('PRFLAN_290', 'Canal de actualização');
-define('PRFLAN_291', 'O canal de Antevisão de Desenvolvimento inclui versões alfa, beta e candidatas a lançamento. Deixe em Estável para sites em produção.');
-define('PRFLAN_292', 'Estável');
-define('PRFLAN_293', 'Antevisão de Desenvolvimento');
-define('PRFLAN_294', 'Pedidos sem um código de segurança');
-define('PRFLAN_295', 'Uma falsificação de pedido entre sites (CSRF) funciona fazendo com que o navegador de um visitante envie um pedido que o visitante não pretendia. O código de segurança é o que comprova que um pedido teve origem numa página gerada por este site.\\nRecusar é a definição segura. Escolha Permitir e registar se uma integração deixou de funcionar e precisar de ver quais os pedidos afectados antes de decidir; cada pedido afectado é então gravado no registo de administração em vez de ser recusado.');
-define('PRFLAN_296', 'Recusar (recomendado)');
-define('PRFLAN_297', 'Permitir e registar');
-define('PRFLAN_298', 'Permitir');
-define('PRFLAN_299', 'Cookie de sessão SameSite');
-define('PRFLAN_300', 'Controla se o navegador envia o cookie de sessão num pedido iniciado a partir de outro site. Lax é a predefinição segura: o cookie continua a ser enviado com uma ligação normal para este site, mas não com um formulário submetido a partir de outro site.\\nEscolha None se um portal de pagamentos, um fornecedor de início de sessão único ou semelhante tiver de submeter dados para este site e ser reconhecido como o visitante com sessão iniciada; requer SSL e reverte para Lax caso não exista. Strict também descarta o cookie nas ligações de entrada, pelo que um visitante que siga uma ligação a partir de outro local chega com a sessão terminada.');
-define('PRFLAN_301', 'Lax (recomendado)');
-define('PRFLAN_302', 'Estrito');
-define('PRFLAN_303', 'Nenhum (requer SSL)');
-define('PRFLAN_304', 'Não definir');
-define('PRFLAN_305', 'Prova de que um pedido teve origem neste site');
-define('PRFLAN_306', 'Uma falsificação de pedido entre sites (CSRF) funciona fazendo com que o navegador de um visitante envie um pedido que o visitante não pretendia. O e107 consegue distinguir um pedido genuíno de um falsificado de duas formas.\\nUm código de segurança é um valor que este site escreve nas suas próprias páginas e verifica quando estas são submetidas. Funciona em qualquer navegador, mas protege apenas uma página à qual esse código tenha sido efectivamente atribuído.\\nA verificação do navegador lê o cabeçalho Sec-Fetch-Site, definido pelo próprio navegador e que nenhuma página web tem permissão para falsificar. Não é necessário enviar nada para a página para que funcione, mas navegadores anteriores ao Chrome 76, Firefox 90 ou Safari 16.4 não o enviam e não podem ser protegidos desta forma.\\nDeixe esta opção na definição recomendada, a menos que tenha um motivo para não o fazer.');
-define('PRFLAN_307', 'Definição recomendada pelo e107');
-define('PRFLAN_308', 'Código de segurança ou verificação do navegador');
-define('PRFLAN_309', 'Verificação do navegador');
-define('PRFLAN_310', 'Verificação do navegador, apenas neste endereço exacto');
-define('PRFLAN_311', 'Código de segurança, recusar sem ele');
-define('PRFLAN_312', 'Código de segurança, permitir sem ele e registar');
-define('PRFLAN_313', 'Aceitar tudo');
-define('PRFLAN_314', 'A verificação do navegador não está disponível neste endereço. Os navegadores enviam o cabeçalho Sec-Fetch-Site apenas para endereços seguros, pelo que num site servido por HTTP simples o cabeçalho nunca chega e uma definição que não exija mais nada recusaria todas as submissões. Sirva este site por HTTPS para utilizar esta opção.');
-define('PRFLAN_315', 'Segundos para responder ao código');
-define('PRFLAN_316', 'Quanto tempo um visitante tem entre o desenho do código e a submissão do formulário. Cada código só pode ser respondido uma vez, certa ou errada, pelo que uma janela curta não oferece uma segunda oportunidade. Aumente este valor se os visitantes que utilizam uma lupa ou um leitor de ecrã comunicarem que o código expirou antes de submeterem.');
-define('PRFLAN_317', 'Responder a partir do mesmo endereço');
-define('PRFLAN_318', 'Recusar um código respondido a partir de um endereço de rede diferente daquele para o qual foi desenhado. Isto impede que um código seja resolvido noutro local e reencaminhado, mas também recusa um visitante genuíno cujo endereço mude entre os dois pedidos, o que acontece em dados móveis, em NAT de nível de operadora (CGNAT), com endereços de privacidade IPv6 rotativos e através do Tor.');
-define('LAN_PREFS_CSRF_NO_PROOF_REFUSE_WRONG_TOKEN', 'Nenhuma prova exigida, mas um código de segurança errado é recusado');
+return [
+    'PRFLAN_1' => "Informação do site",
+    'PRFLAN_2' => "Nome do site",
+    'PRFLAN_3' => "URL do site",
+    'PRFLAN_4' => "Ícone/botão de Hiperligação de site",
+    'PRFLAN_5' => "Slogan do site",
+    'PRFLAN_6' => "Descrição do site",
+    'PRFLAN_7' => "Administrador do site principal",
+    'PRFLAN_8' => "Endereço electrónico de admin do site principal",
+    'PRFLAN_9' => "Isenção de responsabilidade do site",
+    'PRFLAN_13' => "Exibir informações",
+    'PRFLAN_14' => "Exibir informações do tema?",
+    'PRFLAN_15' => "Tempo de renderização de exibição?",
+    'PRFLAN_16' => "Exibir consultas sql?",
+    'PRFLAN_17' => "Comprimir o local de saída usando gzip",
+    'PRFLAN_19' => "Opções da página de inscrição",
+    'PRFLAN_21' => "Opções de exibição de data",
+    'PRFLAN_22' => "Formato de data abreviada",
+    'PRFLAN_23' => "Formato de data por extenso",
+    'PRFLAN_24' => "Formato de data do fórum",
+    'PRFLAN_25' => "Para obter mais informações sobre data formatos consulte o",
+    'PRFLAN_26' => "Deslocamento de tempo",
+    'PRFLAN_27' => "Exemplo, se você definir isso para + 2, todas as vezes em seu site terá duas horas adicionadas a eles",
+    'PRFLAN_28' => "Registo/Entrar de utilizador",
+    'PRFLAN_29' => "Ativar o sistema de registro de utilizador?",
+    'PRFLAN_30' => "permitir que os utilizadores se registrem como membros no seu site",
+    'PRFLAN_32' => "Permitir que a publicação anônima?",
+    'PRFLAN_33' => "Desligue isto para permitir que apenas os membros registados postar comentários etc.",
+    'PRFLAN_35' => "Habilitar a proteção contra as inundações?",
+    'PRFLAN_36' => "Tempo limite de inundação",
+    'PRFLAN_37' => "Auto Ban",
+    'PRFLAN_38' => "Tempo necessário, em segundos, entre 2 publicações para áreas onde os utilizadores podem postar (chat, fóruns...). se um Publicação do utilizador rápido demais, ele será redirecionado para a página inicial",
+    'PRFLAN_40' => "Filtrar palavrões?",
+    'PRFLAN_41' => "se jurando verificado será substituído com a seqüência abaixo",
+    'PRFLAN_42' => "Substitua a cadeia de caracteres",
+    'PRFLAN_43' => "Filtrar palavras",
+    'PRFLAN_44' => "palavras de censor, separado por uma vírgula",
+    'PRFLAN_45' => "COPPA de uso na página de inscrição?",
+    'PRFLAN_46' => "para obter mais informações sobre Veja COPPA",
+    'PRFLAN_47' => "Segurança & proteção",
+    'PRFLAN_48' => "Método de controle do utilizador",
+    'PRFLAN_49' => "Cookies",
+    'PRFLAN_50' => "Sessões",
+    'PRFLAN_52' => "Salvar as alterações",
+    'PRFLAN_53' => "Preferências de site",
+    'PRFLAN_55' => "Nome do cookie/sessão",
+    'PRFLAN_56' => "Fuso horário",
+    'PRFLAN_58' => "Restringir o site apenas para membros",
+    'PRFLAN_59' => "TIC-TAC restringirá a todas as áreas além da primeira página e a página de inscrição apenas para membros",
+    'PRFLAN_60' => "Habilitar o SSL",
+    'PRFLAN_61' => "Só habilite SSL se você tem certeza que sabe o que está fazendo!",
+    'PRFLAN_76' => "CAPTCHA de exibir na página de inscrição.",
+    'PRFLAN_77' => "Opções de exibição de admin",
+    'PRFLAN_78' => "Deixe em branco para desabilitar",
+    'PRFLAN_81' => "CAPTCHA de exibir na página de entrar.",
+    'PRFLAN_83' => "exemplo de",
+    'PRFLAN_87' => "Comentários/publicação",
+    'PRFLAN_88' => "Ativar comentários aninhados",
+    'PRFLAN_89' => "Ícone de comentário novo display",
+    'PRFLAN_90' => "Permitir que os cartazes editar as suas observações",
+    'CUSTSIG_2' => "Nome verdadeiro:",
+    'CUSTSIG_6' => "Assinatura:",
+    'CUSTSIG_7' => "Avatar:",
+    'CUSTSIG_12' => "Esconder",
+    'CUSTSIG_13' => "Campos",
+    'CUSTSIG_14' => "Exposição",
+    'CUSTSIG_15' => "Necessário",
+    'CUSTSIG_16' => "Comprimento mínimo para senhas",
+    'CUSTSIG_17' => "Assine o conteúdo/mailouts",
+    'CUSTSIG_18' => "Não permitir nomes de utilizadores",
+    'CUSTSIG_19' => "nomes de utilizador que contém o texto a seguir será entradas rejeitadas, separadas por vírgulas",
+    'CUSTSIG_20' => "Título de utilizador personalizado",
+    'CUSTSIG_21' => "Confirmação de endereço electrónico",
+    'CUSTSIG_22' => "Opção para ocultar endereço electrónico",
+    'PRFLAN_91' => "Se alguém está atacando o seu site por várias solicitações para o servidor, seu IP será banido automaticamente! Se possível o melhor feito com servidor config!!!",
+    'PRFLAN_92' => "Garantir a verificação da inscrição..--esconder a senha no endereço electrónico?",
+    'PRFLAN_93' => "página de função strftime em php.net",
+    'PRFLAN_94' => "aqui",
+    'PRFLAN_95' => "Exibir informação de plugins:",
+    'PRFLAN_96' => "Exibirá a informação em todas as páginas do admin para cada plugin que suporta este tipo de recurso",
+    'PRFLAN_97' => "Menu único 'Informação de plugins':",
+    'PRFLAN_98' => "Se desabilitado, cada plugin irá exibir sua própria informação em um menu individual. Se habilitado tudo informação será exibida em um menu.",
+    'PRFLAN_102' => "Substituir as URLs clicáveis",
+    'PRFLAN_103' => "Se estiver assinalada e 'Tornar clicável' (acima) também estiver assinalada, os URLs ou endereços de correio electrónico publicados são apresentados como uma hiperligação utilizando o texto das caixas de texto abaixo. Isto evita que URLs ou endereços de correio electrónico muito longos quebrem o esquema.",
+    'PRFLAN_104' => "Texto de substituição de URL",
+    'PRFLAN_105' => "Texto visível de substituição para URLs clicáveis. Imagem pode ser usada usando a tag < img >, com o caminho completo para a imagem",
+    'PRFLAN_106' => "Preferências de núcleo salvas no banco de dados.",
+    'PRFLAN_107' => "Hiperligação de endereço electrónico substituir texto",
+    'PRFLAN_108' => "texto para substituir os links de endereço electrónico com, imagem pode ser usada usando a tag < img >, com o caminho completo para a imagem",
+    'PRFLAN_109' => "Embrulhe palavras longas no texto principal",
+    'PRFLAN_110' => "palavras mais do que o comprimento entrado irão ser empacotadas em uma nova linha",
+    'PRFLAN_111' => "Embrulhe palavras longas em texto do menu",
+    'PRFLAN_113' => "Fora",
+    'PRFLAN_116' => "Classe que pode postar HTML",
+    'PRFLAN_117' => "Isso permitirá aos utilizadores postar grande parte do código HTML em qualquer lugar no site, selecione o userclass para permitir isto.",
+    'PRFLAN_118' => "Use o Geshi para realce de sintaxe",
+    'PRFLAN_119' => "GeSHi é um realçador de sintaxe multi-idioma de código aberto, para mais informações, consulte [hiperligação]",
+    'PRFLAN_120' => "Geshi sintaxe idioma padrão",
+    'PRFLAN_121' => "Se nenhum idioma for especificado em bbtag o código, este idioma será usado para destacar",
+    'PRFLAN_122' => "Habilitar o WYSIWYG textareas",
+    'PRFLAN_123' => "Exibirá um editor what-you-see-is-what-you-get em textareas quando disponível. Aplica-se somente a administradores e utilizadores que têm permissão para postar HTML.",
+    'PRFLAN_124' => "Utilizar aspecto 'clássico' para seguinte/anterior",
+    'PRFLAN_125' => "Transformando isso mostrará as páginas nextprev como 1 2 3... 21 22 23, em vez do novo visual com o dropdown.",
+    'PRFLAN_126' => "Texto a ser exibido na página de inscrição",
+    'PRFLAN_127' => "Fazer URLs clicáveis",
+    'PRFLAN_128' => "Ligar isto irá converter postados URLs ou endereços de Endereço electrónico para hiperlinks",
+    'PRFLAN_129' => "Não permitir múltiplos logons",
+    'PRFLAN_130' => "Ativar Isto impedirá que mais de uma pessoa entrar com o mesmo nome e senha (entrar detalhes partilha)",
+    'PRFLAN_MULTI_LOGIN_NEEDS_DATABASE_UPDATE' => "Isto não tem qualquer efeito até que a actualização da estrutura da base de dados principal tenha sido executada.",
+    'PRFLAN_133' => "A extensão GD exigido, não encontrado",
+    'PRFLAN_134' => "Redirecionar todas as solicitações de URL do site",
+    'PRFLAN_135' => "por exemplo, se seu URL do site acima é definido como http://foo.com, alguém solicitando http://www.foo.com será redirecionado para http://foo.com",
+    'PRFLAN_136' => "Cadastros máximos permitida no mesmo endereço IP.",
+    'PRFLAN_137' => "Exibir o uso de memória",
+    'PRFLAN_138' => "CAPTCHA de exibir na página de senha esquecida.",
+    'PRFLAN_139' => "Exibir alerta quando a senha de administrador principal não mudou durante pelo menos 30 dias",
+    'PRFLAN_140' => "Texto a ser exibido depois da apresentação do formulário de inscrição.",
+    'PRFLAN_142' => "Inundação só",
+    'PRFLAN_143' => "Falha Entrar apenas",
+    'PRFLAN_144' => "Inundação &amp; Entrar falhou",
+    'PRFLAN_145' => "Links em nova janela",
+    'PRFLAN_146' => "Assinale aqui para fazer com que todos os links abrir em uma nova janela (isto se aplicará no site).",
+    'PRFLAN_147' => "Modo de desenvolvimento",
+    'PRFLAN_148' => "Ative funções de desenvolvimento. Isto é para desenvolvedores somente. Não utilize em locais de produção por motivos de segurança.",
+    'PRFLAN_149' => "Recursos avançados",
+    'PRFLAN_150' => "Selecionar método de autenticação de e107",
+    'PRFLAN_151' => "e107 - nenhum método de autenticação alternativo instalado",
+    'PRFLAN_31' => "Verificação de endereço electrónico",
+    'PRFLAN_152' => "Sem verificação",
+    'PRFLAN_153' => "Aprovação de admin",
+    'PRFLAN_154' => "Novo método de verificação de utilizador",
+    'PRFLAN_155' => "Nome para exibição e o nome de logon podem ser diferentes para",
+    'PRFLAN_156' => "Redefinir todos os nomes de exibição",
+    'PRFLAN_157' => "Todos os nomes de exibição foram redefinidos para o nome de utilizador",
+    'PRFLAN_158' => "Exibir o comprimento máximo do nome (5..100)",
+    'PRFLAN_159' => "Visualizar esta página com",
+    'PRFLAN_160' => "Verificar servidores remotos quando validar endereços de endereço electrónico.",
+    'PRFLAN_161' => "Permitir que os utilizadores poder enviar comentários",
+    'PRFLAN_162' => "Informações de contato do site",
+    'PRFLAN_163' => "por exemplo, nome da empresa, endereço, telefone, etc.",
+    'PRFLAN_164' => "Permitir que os utilizadores de endereço electrónico cópia do endereço electrónico de contato para o próprio",
+    'PRFLAN_165' => "Abertura para permitir que o spam, use com cautela",
+    'PRFLAN_166' => "Mostrar imagens de emoticon no formulário de comentário?",
+    'PRFLAN_167' => "Certifique-se de inserir um endereço electrónico opcional",
+    'PRFLAN_168' => "Site contato pessoa(s)",
+    'PRFLAN_169' => "Se o grupo escolhido contiver mais de uma pessoa, o utilizador deverá selecionar uma pessoa do grupo.",
+    'PRFLAN_172' => "Comprimento máximo do nome do logon (10..100)",
+    'PRFLAN_173' => "Verificar se há atualizações de e107 uma vez / dia",
+    'PRFLAN_174' => "Nome para respostas a e-mails do site",
+    'PRFLAN_175' => "Isto aparecerá no campo 'De' das mensagens de registo e de outras mensagens de correio electrónico enviadas por este site",
+    'PRFLAN_176' => "Endereço de endereço electrónico para e-mails do site",
+    'PRFLAN_177' => "Endereço especificado para respostas aos e-mails deste site.",
+    'PRFLAN_178' => "Método de transmissão de senha",
+    'PRFLAN_179' => "(Somente suporte se usando sessões de utilizador de controle).",
+    'PRFLAN_180' => "Texto sem formatação",
+    'PRFLAN_181' => "CHAP, texto sem formatação fallback",
+    'PRFLAN_182' => "CHAP somente",
+    'PRFLAN_183' => "CHAP requer JS habilitado no navegador do utilizador",
+    'PRFLAN_184' => "Método de logon do utilizador",
+    'PRFLAN_188' => "Senha de codificação",
+    'PRFLAN_189' => "MD5 (Legacy)",
+    'PRFLAN_190' => "Salgados",
+    'PRFLAN_191' => "(md5 é geralmente adequado para uma Intranet e muitas vezes para outros sites)",
+    'PRFLAN_192' => "Gerar nomes aleatórios de logon predefinidos de acordo com um padrão",
+    'PRFLAN_193' => "Para permitir que os utilizadores definam seus próprios nomes de entrar, deixe em branco",
+    'PRFLAN_194' => "Alfa # [br]. numérico [br] * [br] alfanumérico chars outros usados como entrou.",
+    'PRFLAN_196' => "Registrar todos os acessos a página",
+    'PRFLAN_197' => "Novo utilizador de entrar automático depois de clicar no hiperligação de inscrição",
+    'PRFLAN_198' => "Se desabilitado, o utilizador tem que logar explicitamente após a inscrição",
+    'PRFLAN_154a' => "Se 'Aprovação do Administrador' estiver seleccionada, recomenda-se que active a notificação por correio electrónico no registo de utilizadores [aqui].",
+    'PRFLAN_196a' => "Diretório de log:",
+    'PRFLAN_199' => "Mostrar links sub Admin",
+    'PRFLAN_200' => "Se habilitado, o Admin slide no menu de navegação (se suportado pelo tema atual) processará sub ligações quando necessário (por exemplo, notícias - criar item de notícias).",
+    'PRFLAN_201' => "Nome de utilizador e senha",
+    'PRFLAN_202' => "Endereço electrónico e senha",
+    'PRFLAN_203' => "Nome de utilizador/Endereço electrónico e senha",
+    'PRFLAN_204' => "Separado plugins em seu próprio menu.",
+    'PRFLAN_205' => "Se habilitada, será exibido em seu próprio menu de navegação, semelhante ao e107 v 0.7 e antes de plugins.",
+    'PRFLAN_206' => "Membros-somente exceções de URL",
+    'PRFLAN_207' => "Membros-modo somente será desativado para URLs que correspondem a nenhum dos termos nesta lista. Um por linha.",
+    'PRFLAN_208' => "Classe de utilizador, que pode enviar links para itens no site",
+    'PRFLAN_209' => "Outras características",
+    'PRFLAN_210' => "Comentários/publicação",
+    'PRFLAN_211' => "Não consigo endereço electrónico opcional se necessário para validação ou entrar",
+    'PRFLAN_212' => "Valor para [x] muito alto - alterado para [y]",
+    'PRFLAN_213' => "Valor para [x] muito baixo - alterado para [y]",
+    'PRFLAN_214' => "Logo do site",
+    'PRFLAN_215' => "Classe que pode postar &lt;script&gt; e tags semelhantes",
+    'PRFLAN_216' => "(Requer HTML postando direitos também)",
+    'PRFLAN_217' => "Filtrar o conteúdo HTML",
+    'PRFLAN_218' => "Se estiver 'desactivada', coloca os utilizadores em maior risco de ataques XSS publicados por membros da classe acima, ou anteriores à versão 0.7.24",
+    'PRFLAN_219' => "Não permitido caracteres encontrados em nome do Cookie (é permitidos apenas caracteres alfanuméricos). Nome do cookie não salvo.",
+    'PRFLAN_220' => "Filtro de abuso de HTML (experimental)",
+    'PRFLAN_221' => "Bloqueia algumas tags incomparáveis para aqueles permitido postar HTML",
+    'PRFLAN_222' => "CAPTCHA de exibir na página de entrar do admin-área.",
+    'PRFLAN_223' => "Completamente de Automated Public Turing test dizer computadores e humanos Apart",
+    'PRFLAN_224' => "Sistema de registro de utilizador",
+    'PRFLAN_225' => "Usado pelo Facebook e outros. Pelo menos deveria ter uma imagem quadrada de 144px em largura e altura.",
+    'PRFLAN_226' => "Usado por alguns temas como a imagem do cabeçalho em algumas páginas.",
+    'PRFLAN_227' => "Utilizado por alguns temas. Coloque 'SITETAG' no seu tema para utilizar este valor.",
+    'PRFLAN_228' => "Utilizado por alguns temas. Coloque 'SITEDESCRIPTION' no seu tema para utilizar este valor.",
+    'PRFLAN_229' => "Utilizado por alguns temas. Coloque 'SITEDISCLAIMER' no seu tema para utilizar este valor.",
+    'PRFLAN_230' => "Formato do campo data/hora de entrada",
+    'PRFLAN_231' => "Máximos logons com falha antes de proibição:",
+    'PRFLAN_232' => "Logons com falha do mesmo IP serão banidos depois de tantas tentativas.",
+    'PRFLAN_233' => "Moderar os comentários feitos por:",
+    'PRFLAN_234' => "Comentários exigirá a aprovação manual por um administrador antes de ser visível a outros utilizadores",
+    'PRFLAN_235' => "Comentário de classificação:",
+    'PRFLAN_236' => "Mais recente comenta primeiro",
+    'PRFLAN_237' => "Comentários mais recentes última",
+    'PRFLAN_238' => "Carregamento de arquivo",
+    'PRFLAN_239' => "O tamanho máximo de carregamento imposto pelas configurações do php. ini é:",
+    'PRFLAN_240' => "Limites de carregamento filetype",
+    'PRFLAN_241' => "* * Por motivos de segurança estes valores só podem ser alterados manualmente no seguinte arquivo:",
+    'PRFLAN_242' => "Frameworks de JavaScript (para fins apenas de teste)",
+    'PRFLAN_243' => "Auto (sob demanda)",
+    'PRFLAN_244' => "Área do administrador",
+    'PRFLAN_245' => "Front-end",
+    'PRFLAN_246' => "Ambos",
+    'PRFLAN_247' => "Desabilitado",
+    'PRFLAN_248' => "Desativar a consolidação de roteiros",
+    'PRFLAN_249' => "Se desativado, scripts serão carregados em um arquivo consolidado",
+    'PRFLAN_250' => "Habilitar compressão de zlib roteiros consolidados:",
+    'PRFLAN_251' => "Usado somente quando a consolidação do roteiro está habilitada",
+    'PRFLAN_252' => "Desative cache de servidor consolidado de scripts:",
+    'PRFLAN_253' => "Desative o cache do navegador de scripts consolidadas:",
+    'PRFLAN_254' => "Endereço electrónico & informação de contato",
+    'PRFLAN_255' => "Carregamento de arquivo",
+    'PRFLAN_256' => "Opções avançadas",
+    'PRFLAN_257' => "Framework de JavaScript",
+    'PRFLAN_258' => "Visibilidade do formulário de contato",
+    'PRFLAN_259' => "Registre-se e faça entrar",
+    'PRFLAN_260' => "Entrar apenas",
+    'PRFLAN_261' => "Opções de campo",
+    'PRFLAN_262' => "Senha no endereço electrónico de confirmação",
+    'PRFLAN_263' => "Deve ser exclusivo para este site",
+    'PRFLAN_264' => "Frontpage é a página de entrar (entrar.php)",
+    'PRFLAN_265' => "A página inicial é a página inicial (membersonly.php)",
+    'PRFLAN_266' => "Quando desconectado, para qual página o utilizador deve ser direcionado?",
+    'PRFLAN_267' => "Método de endereço electrónico",
+    'PRFLAN_268' => "Editor em linha do frontend",
+    'PRFLAN_269' => "Admins com esta classe de utilizador (e as permissões de administrador apropriadas) serão capazes de editar html diretamente através da área de frontend.",
+    'PRFLAN_270' => "Filtro do formulário de contato",
+    'PRFLAN_271' => "Ignore os envios de formulários que contenham essas palavras ou frases. Um por linha.",
+    'PRFLAN_272' => "Tempo da sessão",
+    'PRFLAN_273' => "Vida útil em segundos. 0 = até que o navegador seja fechado.",
+    'PRFLAN_274' => "O formulário de contato estará visível apenas para este grupo de classe de utilizador.",
+    'PRFLAN_275' => "Visualize esta página usando https (SSL) para modificar esta opção",
+    'PRFLAN_276' => "PHP padrão (preferido)",
+    'PRFLAN_277' => "Configurações de GDPR",
+    'PRFLAN_278' => "URL para a Política de Privacidade",
+    'PRFLAN_279' => "Verifique se o url existe! É melhor usar um url absoluto. Esta configuração será usada em todos os lugares que exigem consentimento do utilizador (por exemplo, inscrição, formulário / menu de contato etc.).",
+    'PRFLAN_280' => "URL para os termos e condições do site",
+    'PRFLAN_281' => "As 2 ligações acima são utilizadas em várias páginas deste site (por exemplo, no registo e no formulário/menu de contacto).\nPor favor, crie 2 páginas (caso ainda não o tenha feito) que contenham a sua 'Política de Privacidade' e os 'Termos e Condições' do site.\nExistem vários sites que podem gerar esses textos por si.\nCopie os URLs dessas páginas para os campos acima (por exemplo, /page/privacy-policy ou /page/terms-and-conditions).\nCertifique-se apenas de que as páginas e os URLs existem e estão a funcionar!",
+    'PRFLAN_282' => "Método de salvar sessão",
+    'PRFLAN_SESSION_SAVE_METHOD_DATABASE' => "Base de dados",
+    'PRFLAN_SESSION_SAVE_METHOD_HELP' => "Onde as sessões dos visitantes são guardadas. Com ficheiros, as páginas de um visitante carregam uma após a outra; sem bloqueio, carregam em simultâneo e a página que terminar em último lugar guarda a sessão.",
+    'PRFLAN_SESSION_SAVE_METHOD_FILES' => "Ficheiros",
+    'PRFLAN_SESSION_SAVE_METHOD_NONBLOCKING' => "Ficheiros, sem bloqueio",
+    'PRFLAN_SESSION_SAVE_METHOD_NONBLOCKING_UNREACHABLE' => "A directiva open_basedir do PHP impede o e107 de aceder ao directório de sessões, pelo que as sessões são guardadas em ficheiros com bloqueio.",
+    'PRFLAN_283' => "Exibir rótulos da barra de navegação",
+    'PRFLAN_284' => "Recolher a barra lateral de navegação por padrão",
+    'PRFLAN_285' => "Dicas de ajuda do campo de exibição",
+    'PRFLAN_286' => "Filtros de conteúdo",
+    'PRFLAN_287' => "Apresentar botão de depuração na barra de navegação da área de administração",
+    'PRFLAN_288' => "Anfitriões Fidedignos",
+    'PRFLAN_289' => "Nomes de anfitrião adicionais que o site aceitará no cabeçalho Host, um por linha. O anfitrião extraído do URL do Site é sempre fidedigno; as entradas aqui são adicionadas a essa lista. Cole um URL completo e o valor guardado será normalizado apenas para o anfitrião.",
+    'PRFLAN_290' => "Canal de actualização",
+    'PRFLAN_291' => "O canal de Antevisão de Desenvolvimento inclui versões alfa, beta e candidatas a lançamento. Deixe em Estável para sites em produção.",
+    'PRFLAN_292' => "Estável",
+    'PRFLAN_293' => "Antevisão de Desenvolvimento",
+    'PRFLAN_294' => "Pedidos sem um código de segurança",
+    'PRFLAN_295' => "Uma falsificação de pedido entre sites (CSRF) funciona fazendo com que o navegador de um visitante envie um pedido que o visitante não pretendia. O código de segurança é o que comprova que um pedido teve origem numa página gerada por este site.\nRecusar é a definição segura. Escolha Permitir e registar se uma integração deixou de funcionar e precisar de ver quais os pedidos afectados antes de decidir; cada pedido afectado é então gravado no registo de administração em vez de ser recusado.",
+    'PRFLAN_296' => "Recusar (recomendado)",
+    'PRFLAN_297' => "Permitir e registar",
+    'PRFLAN_298' => "Permitir",
+    'PRFLAN_299' => "Cookie de sessão SameSite",
+    'PRFLAN_300' => "Controla se o navegador envia o cookie de sessão num pedido iniciado a partir de outro site. Lax é a predefinição segura: o cookie continua a ser enviado com uma ligação normal para este site, mas não com um formulário submetido a partir de outro site.\nEscolha None se um portal de pagamentos, um fornecedor de início de sessão único ou semelhante tiver de submeter dados para este site e ser reconhecido como o visitante com sessão iniciada; requer SSL e reverte para Lax caso não exista. Strict também descarta o cookie nas ligações de entrada, pelo que um visitante que siga uma ligação a partir de outro local chega com a sessão terminada.",
+    'PRFLAN_301' => "Lax (recomendado)",
+    'PRFLAN_302' => "Estrito",
+    'PRFLAN_303' => "Nenhum (requer SSL)",
+    'PRFLAN_304' => "Não definir",
+    'PRFLAN_305' => "Prova de que um pedido teve origem neste site",
+    'PRFLAN_306' => "Uma falsificação de pedido entre sites (CSRF) funciona fazendo com que o navegador de um visitante envie um pedido que o visitante não pretendia. O e107 consegue distinguir um pedido genuíno de um falsificado de duas formas.\nUm código de segurança é um valor que este site escreve nas suas próprias páginas e verifica quando estas são submetidas. Funciona em qualquer navegador, mas protege apenas uma página à qual esse código tenha sido efectivamente atribuído.\nA verificação do navegador lê o cabeçalho Sec-Fetch-Site, definido pelo próprio navegador e que nenhuma página web tem permissão para falsificar. Não é necessário enviar nada para a página para que funcione, mas navegadores anteriores ao Chrome 76, Firefox 90 ou Safari 16.4 não o enviam e não podem ser protegidos desta forma.\nDeixe esta opção na definição recomendada, a menos que tenha um motivo para não o fazer.",
+    'PRFLAN_307' => "Definição recomendada pelo e107",
+    'PRFLAN_308' => "Código de segurança ou verificação do navegador",
+    'PRFLAN_309' => "Verificação do navegador",
+    'PRFLAN_310' => "Verificação do navegador, apenas neste endereço exacto",
+    'PRFLAN_311' => "Código de segurança, recusar sem ele",
+    'PRFLAN_312' => "Código de segurança, permitir sem ele e registar",
+    'PRFLAN_313' => "Aceitar tudo",
+    'PRFLAN_314' => "A verificação do navegador não está disponível neste endereço. Os navegadores enviam o cabeçalho Sec-Fetch-Site apenas para endereços seguros, pelo que num site servido por HTTP simples o cabeçalho nunca chega e uma definição que não exija mais nada recusaria todas as submissões. Sirva este site por HTTPS para utilizar esta opção.",
+    'PRFLAN_315' => "Segundos para responder ao código",
+    'PRFLAN_316' => "Quanto tempo um visitante tem entre o desenho do código e a submissão do formulário. Cada código só pode ser respondido uma vez, certa ou errada, pelo que uma janela curta não oferece uma segunda oportunidade. Aumente este valor se os visitantes que utilizam uma lupa ou um leitor de ecrã comunicarem que o código expirou antes de submeterem.",
+    'PRFLAN_317' => "Responder a partir do mesmo endereço",
+    'PRFLAN_318' => "Recusar um código respondido a partir de um endereço de rede diferente daquele para o qual foi desenhado. Isto impede que um código seja resolvido noutro local e reencaminhado, mas também recusa um visitante genuíno cujo endereço mude entre os dois pedidos, o que acontece em dados móveis, em NAT de nível de operadora (CGNAT), com endereços de privacidade IPv6 rotativos e através do Tor.",
+    'LAN_PREFS_CSRF_NO_PROOF_REFUSE_WRONG_TOKEN' => "Nenhuma prova exigida, mas um código de segurança errado é recusado",
+];
